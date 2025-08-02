@@ -1,0 +1,2262 @@
+<!DOCTYPE html>
+<html lang="bn">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>পত্রিকার শব্দভান্ডার - ২০৫ শব্দের সম্পূর্ণ তালিকা</title>
+    <link href="https://fonts.cdnfonts.com/css/kalpurush" rel="stylesheet">
+    
+    <style>
+        /* General Reset */
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        /* Print Styles */
+        @media print {
+            body { 
+                margin: 0; 
+                font-size: 9pt; 
+            }
+            .page-break { 
+                page-break-before: always; 
+            }
+            .no-print { 
+                display: none; 
+            }
+        }
+
+        /* Body Styling */
+        body {
+            font-family: 'Noto Sans Bengali', 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            line-height: 1.4;
+            margin: 20px;
+            background-color: #f8f9fa;
+            color: #333;
+        }
+
+        /* Container Styling */
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            background: white;
+            padding: 30px;
+            border-radius: 10px;
+            box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+        }
+
+        /* Header Styling */
+        .header {
+            text-align: center;
+            border-bottom: 3px solid #2c5aa0;
+            padding-bottom: 20px;
+            margin-bottom: 30px;
+        }
+
+        .header h1 {
+            color: #2c5aa0;
+            font-size: 2.2em;
+            margin-bottom: 10px;
+            font-weight: bold;
+        }
+
+        .header .subtitle {
+            color: #666;
+            font-size: 1.1em;
+            font-style: italic;
+        }
+
+        /* Search Bar Styling */
+        .search-bar {
+            margin-bottom: 20px;
+            text-align: center;
+        }
+
+        .search-bar input {
+            padding: 10px;
+            width: 300px;
+            border: 1px solid #e0e0e0;
+            border-radius: 6px;
+            font-family: 'Noto Sans Bengali', sans-serif;
+            font-size: 1em;
+        }
+
+        /* Section Styling */
+        .section {
+            margin-bottom: 40px;
+        }
+
+        .section-header {
+            background: linear-gradient(135deg, #2c5aa0, #1e3d72);
+            color: white;
+            padding: 15px 20px;
+            border-radius: 8px;
+            margin-bottom: 20px;
+            font-size: 1.3em;
+            font-weight: bold;
+            text-align: center;
+        }
+
+        /* Term Grid Styling */
+        .term-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(350px, 1fr));
+            gap: 15px;
+            margin-bottom: 30px;
+        }
+
+        /* Term Card Styling */
+        .term-card {
+            border: 1px solid #e0e0e0;
+            border-radius: 8px;
+            padding: 15px;
+            background: #fafafa;
+            transition: transform 0.2s ease;
+        }
+
+        .term-card:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+        }
+
+        .term-name {
+            font-weight: bold;
+            color: #2c5aa0;
+            font-size: 1.1em;
+            margin-bottom: 5px;
+        }
+
+        .pronunciation {
+            color: #666;
+            font-style: italic;
+            font-size: 0.9em;
+            margin-bottom: 8px;
+        }
+
+        .meaning {
+            color: #333;
+            margin-bottom: 8px;
+            display: flex;
+            gap: 10px;
+        }
+
+        .simple-meaning {
+            flex: 1;
+            font-weight: 500;
+        }
+
+        .bengali-meaning {
+            flex: 1;
+            color: #0066cc;
+            border-left: 2px solid #e0e0e0;
+            padding-left: 10px;
+        }
+
+        .example {
+            color: #555;
+            font-style: italic;
+            font-size: 0.95em;
+            background: #f0f7ff;
+            padding: 8px;
+            border-radius: 4px;
+            border-left: 3px solid #2c5aa0;
+        }
+
+        /* Table of Contents Styling */
+        .toc {
+            background: #f8f9fa;
+            padding: 20px;
+            border-radius: 8px;
+            margin-bottom: 30px;
+            border-left: 4px solid #2c5aa0;
+        }
+
+        .toc h2 {
+            color: #2c5aa0;
+            margin-bottom: 15px;
+        }
+
+        .toc-item {
+            padding: 5px 0;
+            border-bottom: 1px dotted #ddd;
+        }
+
+        .toc-item:last-child {
+            border-bottom: none;
+        }
+
+        /* Stats Box Styling */
+        .stats-box {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+            gap: 15px;
+            margin-bottom: 30px;
+        }
+
+        .stat-card {
+            background: linear-gradient(135deg, #667eea, #764ba2);
+            color: white;
+            padding: 20px;
+            border-radius: 8px;
+            text-align: center;
+        }
+
+        .stat-number {
+            font-size: 2em;
+            font-weight: bold;
+            margin-bottom: 5px;
+        }
+
+        /* Print Button Styling */
+        .print-btn {
+            background: #2c5aa0;
+            color: white;
+            border: none;
+            padding: 12px 24px;
+            border-radius: 6px;
+            cursor: pointer;
+            font-size: 1em;
+            margin-bottom: 20px;
+            transition: background 0.3s ease;
+        }
+
+        .print-btn:hover {
+            background: #1e3d72;
+        }
+
+        /* Footer Styling */
+        .footer {
+            text-align: center;
+            margin-top: 40px;
+            padding-top: 20px;
+            border-top: 2px solid #e0e0e0;
+            color: #666;
+        }
+
+        /* Responsive Design */
+        @media (max-width: 768px) {
+            .term-grid {
+                grid-template-columns: 1fr;
+            }
+
+            .search-bar input {
+                width: 100%;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="header">
+            <h1>পত্রিকার শব্দভান্ডার - ২০৫ শব্দ</h1>
+            <div class="subtitle">সংবাদপত্র ও বিশ্লেষণধর্মী লেখার জন্য অপরিহার্য শব্দভান্ডার</div>
+            <div style="margin-top: 15px; color: #888; font-size: 0.9em;">
+                পাঠক ও লেখকদের জন্য ব্যাপক রেফারেন্স
+            </div>
+        </div>
+
+        <div class="no-print">
+            <button class="print-btn" onclick="window.print()">📄 প্রিন্ট/পিডিএফ হিসেবে সংরক্ষণ</button>
+            <div class="search-bar">
+                <input type="text" id="searchInput" placeholder="শব্দ অনুসন্ধান করুন..." onkeyup="searchTerms()">
+            </div>
+        </div>
+
+        <div class="stats-box">
+            <div class="stat-card">
+                <div class="stat-number">205</div>
+                <div>মোট শব্দ</div>
+            </div>
+            <div class="stat-card">
+                <div class="stat-number">13</div>
+                <div>বিভাগ</div>
+            </div>
+            <div class="stat-card">
+                <div class="stat-number">3</div>
+                <div>ভাষা</div>
+            </div>
+        </div>
+
+        <div class="toc">
+            <h2>📚 বিষয়বস্তুর তালিকা</h2>
+            <div class="toc-item"><strong>রাজনীতি, সরকার ও কূটনীতি (পর্ব ১)</strong> - ২০টি শব্দ</div>
+            <div class="toc-item"><strong>রাজনীতি, সরকার ও কূটনীতি (পর্ব ২)</strong> - ২০টি শব্দ</div>
+            <div class="toc-item"><strong>রাজনীতি, সরকার ও কূটনীতি (পর্ব ৩)</strong> - ১০টি শব্দ</div>
+            <div class="toc-item"><strong>অর্থনীতি, অর্থ ও ব্যবসা (পর্ব ১)</strong> - ২০টি শব্দ</div>
+            <div class="toc-item"><strong>অর্থনীতি, অর্থ ও ব্যবসা (পর্ব ২)</strong> - ২০টি শব্দ</div>
+            <div class="toc-item"><strong>অর্থনীতি, অর্থ ও ব্যবসা (পর্ব ৩)</strong> - ১০টি শব্দ</div>
+            <div class="toc-item"><strong>বিশ্লেষণ, মতামত ও সাধারণ ক্রিয়াপদ (পর্ব ১)</strong> - ১৫টি শব্দ</div>
+            <div class="toc-item"><strong>বিশ্লেষণ, মতামত ও সাধারণ ক্রিয়াপদ (পর্ব ২)</strong> - ২০টি শব্দ</div>
+            <div class="toc-item"><strong>সংঘাত, আইন ও সামাজিক বিষয় (পর্ব ১)</strong> - ১৫টি শব্দ</div>
+            <div class="toc-item"><strong>সংঘাত, আইন ও সামাজিক বিষয় (পর্ব ২)</strong> - ২০টি শব্দ</div>
+            <div class="toc-item"><strong>বিশেষণ ও ক্রিয়া-বিশেষণ (পর্ব ১)</strong> - ১৫টি শব্দ</div>
+            <div class="toc-item"><strong>বিশেষণ ও ক্রিয়া-বিশেষণ (পর্ব ২)</strong> - ২০টি শব্দ</div>
+        </div>
+
+        <!-- Politics, Government & Diplomacy (Part 1) -->
+        <div class="section" id="politics-part1">
+            <div class="section-header">রাজনীতি, সরকার ও কূটনীতি (পর্ব ১) - ২০ শব্দ</div>
+            <div class="term-grid">
+                <div class="term-card">
+                    <div class="term-name">Incumbent</div>
+                    <div class="pronunciation">/ইন-কাম-বেন্ট/</div>
+                    <div class="meaning">
+                        <div class="simple-meaning">Current office-holder</div>
+                        <div class="bengali-meaning">ক্ষমতাসীন ব্যক্তি বা সরকার</div>
+                    </div>
+                    <div class="example">The incumbent president is facing a tough re-election campaign.</div>
+                </div>
+                <div class="term-card">
+                    <div class="term-name">Bipartisan</div>
+                    <div class="pronunciation">/বাই-পার-টি-জান/</div>
+                    <div class="meaning">
+                        <div class="simple-meaning">Involving two political parties</div>
+                        <div class="bengali-meaning">দ্বিদলীয় / উভয়দলের</div>
+                    </div>
+                    <div class="example">The senate passed the bill with strong bipartisan support.</div>
+                </div>
+                <div class="term-card">
+                    <div class="term-name">Regime</div>
+                    <div class="pronunciation">/রে-জিম/</div>
+                    <div class="meaning">
+                        <div class="simple-meaning">Government (often authoritarian)</div>
+                        <div class="bengali-meaning">শাসনব্যবস্থা (সাধারণত স্বৈরাচারী)</div>
+                    </div>
+                    <div class="example">The new sanctions are aimed at the country's military regime.</div>
+                </div>
+                <div class="term-card">
+                    <div class="term-name">Sanction</div>
+                    <div class="pronunciation">/স্যাং-শন/</div>
+                    <div class="meaning">
+                        <div class="simple-meaning">Penalty / Embargo</div>
+                        <div class="bengali-meaning">নিষেধাজ্ঞা (অর্থনৈতিক/বাণিজ্যিক)</div>
+                    </div>
+                    <div class="example">The UN imposed fresh sanctions on the nation for violating the treaty.</div>
+                </div>
+                <div class="term-card">
+                    <div class="term-name">Diplomacy</div>
+                    <div class="pronunciation">/ডি-প্লো-ম্যা-সি/</div>
+                    <div class="meaning">
+                        <div class="simple-meaning">International relations</div>
+                        <div class="bengali-meaning">কূটনীতি</div>
+                    </div>
+                    <div class="example">The crisis was resolved through quiet diplomacy.</div>
+                </div>
+                <div class="term-card">
+                    <div class="term-name">Communique</div>
+                    <div class="pronunciation">/ক-মিউ-নি-কে/</div>
+                    <div class="meaning">
+                        <div class="simple-meaning">Official statement</div>
+                        <div class="bengali-meaning">যৌথ বা সরকারি বিবৃতি</div>
+                    </div>
+                    <div class="example">A communique was issued after the bilateral meeting.</div>
+                </div>
+                <div class="term-card">
+                    <div class="term-name">Ratify</div>
+                    <div class="pronunciation">/র‍্যা-টি-ফাই/</div>
+                    <div class="meaning">
+                        <div class="simple-meaning">Formally approve / Confirm</div>
+                        <div class="bengali-meaning">আনুষ্ঠানিকভাবে অনুমোদন করা</div>
+                    </div>
+                    <div class="example">The parliament is expected to ratify the international treaty next month.</div>
+                </div>
+                <div class="term-card">
+                    <div class="term-name">Coalition</div>
+                    <div class="pronunciation">/কো-আ-লি-শন/</div>
+                    <div class="meaning">
+                        <div class="simple-meaning">Alliance / Partnership</div>
+                        <div class="bengali-meaning">জোট / মোর্চা</div>
+                    </div>
+                    <div class="example">A coalition government was formed after no single party won a majority.</div>
+                </div>
+                <div class="term-card">
+                    <div class="term-name">Referendum</div>
+                    <div class="pronunciation">/রে-ফা-রেন-ডাম/</div>
+                    <div class="meaning">
+                        <div class="simple-meaning">Public vote</div>
+                        <div class="bengali-meaning">গণভোট</div>
+                    </div>
+                    <div class="example">The country will hold a referendum on joining the union.</div>
+                </div>
+                <div class="term-card">
+                    <div class="term-name">Geopolitics</div>
+                    <div class="pronunciation">/জি-ও-পলি-টিক্স/</div>
+                    <div class="meaning">
+                        <div class="simple-meaning">Politics & geography</div>
+                        <div class="bengali-meaning">ভূ-রাজনীতি</div>
+                    </div>
+                    <div class="example">The article analyzes the complex geopolitics of the region.</div>
+                </div>
+                <div class="term-card">
+                    <div class="term-name">Sovereignty</div>
+                    <div class="pronunciation">/সভ-রেন-টি/</div>
+                    <div class="meaning">
+                        <div class="simple-meaning">Autonomy / Independence</div>
+                        <div class="bengali-meaning">সার্বভৌমত্ব</div>
+                    </div>
+                    <div class="example">The nation fiercely defends its national sovereignty.</div>
+                </div>
+                <div class="term-card">
+                    <div class="term-name">Exacerbate</div>
+                    <div class="pronunciation">/এক্স-অ্যা-সার-বেট/</div>
+                    <div class="meaning">
+                        <div class="simple-meaning">Worsen / Aggravate</div>
+                        <div class="bengali-meaning">আরও খারাপ করা / তীব্র করা</div>
+                    </div>
+                    <div class="example">The new policy could exacerbate tensions between the two communities.</div>
+                </div>
+                <div class="term-card">
+                    <div class="term-name">Escalate</div>
+                    <div class="pronunciation">/এস-কা-লেট/</div>
+                    <div class="meaning">
+                        <div class="simple-meaning">Increase / Intensify</div>
+                        <div class="bengali-meaning">বৃদ্ধি পাওয়া বা করা (উত্তেজনা)</div>
+                    </div>
+                    <div class="example">The border dispute has escalated into a full-blown conflict.</div>
+                </div>
+                <div class="term-card">
+                    <div class="term-name">Concede</div>
+                    <div class="pronunciation">/কন-সিড/</div>
+                    <div class="meaning">
+                        <div class="simple-meaning">Admit defeat</div>
+                        <div class="bengali-meaning">পরাজয় স্বীকার করা</div>
+                    </div>
+                    <div class="example">The opposition candidate conceded the election late last night.</div>
+                </div>
+                <div class="term-card">
+                    <div class="term-name">Mandate</div>
+                    <div class="pronunciation">/ম্যা-ন-ডেট/</div>
+                    <div class="meaning">
+                        <div class="simple-meaning">Authority to act / Command</div>
+                        <div class="bengali-meaning">जनादेश / কার্যকরী ক্ষমতা</div>
+                    </div>
+                    <div class="example">The newly elected government has a clear mandate for reform.</div>
+                </div>
+                <div class="term-card">
+                    <div class="term-name">Filibuster</div>
+                    <div class="pronunciation">/ফি-লি-বাস-টার/</div>
+                    <div class="meaning">
+                        <div class="simple-meaning">Delaying tactics in legislature</div>
+                        <div class="bengali-meaning">আইনসভায় বিল পাশ বিলম্বিত করার কৌশল</div>
+                    </div>
+                    <div class="example">The opposition attempted to filibuster the controversial bill.</div>
+                </div>
+                <div class="term-card">
+                    <div class="term-name">Grassroots</div>
+                    <div class="pronunciation">/গ্রাস-রুটস/</div>
+                    <div class="meaning">
+                        <div class="simple-meaning">Common people / Local level</div>
+                        <div class="bengali-meaning">তৃণমূল পর্যায়</div>
+                    </div>
+                    <div class="example">The movement gained momentum thanks to its grassroots support.</div>
+                </div>
+                <div class="term-card">
+                    <div class="term-name">Autonomy</div>
+                    <div class="pronunciation">/অ-ট-ন-মি/</div>
+                    <div class="meaning">
+                        <div class="simple-meaning">Self-governance</div>
+                        <div class="bengali-meaning">স্বায়ত্তশাসন</div>
+                    </div>
+                    <div class="example">The region has been granted greater autonomy.</div>
+                </div>
+                <div class="term-card">
+                    <div class="term-name">Rhetoric</div>
+                    <div class="pronunciation">/রে-ট-রিক/</div>
+                    <div class="meaning">
+                        <div class="simple-meaning">Persuasive language</div>
+                        <div class="bengali-meaning">বাগাড়ম্বর / ভাষণশৈলী</div>
+                    </div>
+                    <div class="example">The election campaign was filled with inflammatory rhetoric.</div>
+                </div>
+                <div class="term-card">
+                    <div class="term-name">Hegemony</div>
+                    <div class="pronunciation">/হে-জে-ম-নি/</div>
+                    <div class="meaning">
+                        <div class="simple-meaning">Dominance / Leadership</div>
+                        <div class="bengali-meaning">আধিপত্য / নেতৃত্ব</div>
+                    </div>
+                    <div class="example">The report discusses the nation's growing economic hegemony in the region.</div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Politics, Government & Diplomacy (Part 2) -->
+        <div class="section" id="politics-part2">
+            <div class="section-header">রাজনীতি, সরকার ও কূটনীতি (পর্ব ২) - ২০ শব্দ</div>
+            <div class="term-grid">
+                <div class="term-card">
+                    <div class="term-name">Aide</div>
+                    <div class="pronunciation">/এইড/</div>
+                    <div class="meaning">
+                        <div class="simple-meaning">Assistant / Advisor</div>
+                        <div class="bengali-meaning">সহকারী / উপদেষ্টা</div>
+                    </div>
+                    <div class="example">A senior aide to the minister was present at the meeting.</div>
+                </div>
+                <div class="term-card">
+                    <div class="term-name">Envoy</div>
+                    <div class="pronunciation">/এন-ভয়/</div>
+                    <div class="meaning">
+                        <div class="simple-meaning">Messenger / Representative</div>
+                        <div class="bengali-meaning">দূত / প্রতিনিধি</div>
+                    </div>
+                    <div class="example">The UN has sent a special envoy to negotiate a ceasefire.</div>
+                </div>
+                <div class="term-card">
+                    <div class="term-name">Dissident</div>
+                    <div class="pronunciation">/ডি-সি-ডেন্ট/</div>
+                    <div class="meaning">
+                        <div class="simple-meaning">Protester / Rebel</div>
+                        <div class="bengali-meaning">ভিন্নমতাবলম্বী / বিদ্রোহী</div>
+                    </div>
+                    <div class="example">The government arrested several prominent dissidents.</div>
+                </div>
+                <div class="term-card">
+                    <div class="term-name">Plebiscite</div>
+                    <div class="pronunciation">/প্লে-বি-সাইট/</div>
+                    <div class="meaning">
+                        <div class="simple-meaning">Direct vote / Referendum</div>
+                        <div class="bengali-meaning">গণভোট (বিশেষত সার্বভৌমত্ব নিয়ে)</div>
+                    </div>
+                    <div class="example">The region will hold a plebiscite to decide its future status.</div>
+                </div>
+                <div class="term-card">
+                    <div class="term-name">Veto</div>
+                    <div class="pronunciation">/ভি-টো/</div>
+                    <div class="meaning">
+                        <div class="simple-meaning">Reject / Forbid</div>
+                        <div class="bengali-meaning">ভেটো / নাকচ করার ক্ষমতা</div>
+                    </div>
+                    <div class="example">The president has the power to veto any legislation passed by the parliament.</div>
+                </div>
+                <div class="term-card">
+                    <div class="term-name">Impeachment</div>
+                    <div class="pronunciation">/ইম-পিচ-মেন্ট/</div>
+                    <div class="meaning">
+                        <div class="simple-meaning">Charging a public official</div>
+                        <div class="bengali-meaning">অভিশংসন (রাষ্ট্রীয় কর্মকর্তাকে)</div>
+                    </div>
+                    <div class="example">The parliament began impeachment proceedings against the judge.</div>
+                </div>
+                <div class="term-card">
+                    <div class="term-name">Constituency</div>
+                    <div class="pronunciation">/কন-স্টি-চু-য়েন-সি/</div>
+                    <div class="meaning">
+                        <div class="simple-meaning">Electorate / Voting area</div>
+                        <div class="bengali-meaning">নির্বাচনী এলাকা</div>
+                    </div>
+                    <div class="example">The politician is very popular in his constituency.</div>
+                </div>
+                <div class="term-card">
+                    <div class="term-name">Annexation</div>
+                    <div class="pronunciation">/অ্যা-নেক-সেই-শন/</div>
+                    <div class="meaning">
+                        <div class="simple-meaning">Seizure / Taking control of</div>
+                        <div class="bengali-meaning">বলপূর্বক অন্তর্ভুক্তি / দখল</div>
+                    </div>
+                    <div class="example">The annexation of the territory was condemned internationally.</div>
+                </div>
+                <div class="term-card">
+                    <div class="term-name">Ceasefire</div>
+                    <div class="pronunciation">/সিজ-ফায়ার/</div>
+                    <div class="meaning">
+                        <div class="simple-meaning">Truce / Armistice</div>
+                        <div class="bengali-meaning">যুদ্ধবিরতি</div>
+                    </div>
+                    <div class="example">Both sides have agreed to a temporary ceasefire.</div>
+                </div>
+                <div class="term-card">
+                    <div class="term-name">Pundit</div>
+                    <div class="pronunciation">/পান-ডিট/</div>
+                    <div class="meaning">
+                        <div class="simple-meaning">Expert / Commentator</div>
+                        <div class="bengali-meaning">বিশেষজ্ঞ / রাজনৈতিক ভাষ্যকার</div>
+                    </div>
+                    <div class="example">Political pundits are debating the likely outcome of the election.</div>
+                </div>
+                <div class="term-card">
+                    <div class="term-name">Protocol</div>
+                    <div class="pronunciation">/প্রো-টো-কল/</div>
+                    <div class="meaning">
+                        <div class="simple-meaning">Official procedure / Etiquette</div>
+                        <div class="bengali-meaning">আনুষ্ঠানিক নিয়মকানুন / প্রোটোকল</div>
+                    </div>
+                    <div class="example">The visiting dignitary was welcomed with full diplomatic protocol.</div>
+                </div>
+                <div class="term-card">
+                    <div class="term-name">Autocrat</div>
+                    <div class="pronunciation">/অ-টো-ক্র্যাট/</div>
+                    <div class="meaning">
+                        <div class="simple-meaning">Absolute ruler / Dictator</div>
+                        <div class="bengali-meaning">স্বৈরশাসক / একনায়ক</div>
+                    </div>
+                    <div class="example">The autocrat has ruled the country for over three decades.</div>
+                </div>
+                <div class="term-card">
+                    <div class="term-name">Sedition</div>
+                    <div class="pronunciation">/সে-ডি-শন/</div>
+                    <div class="meaning">
+                        <div class="simple-meaning">Incitement of rebellion</div>
+                        <div class="bengali-meaning">রাষ্ট্রদ্রোহিতা</div>
+                    </div>
+                    <div class="example">He was charged with sedition for his anti-government speeches.</div>
+                </div>
+                <div class="term-card">
+                    <div class="term-name">Lame duck</div>
+                    <div class="pronunciation">/লেইম ডাক/</div>
+                    <div class="meaning">
+                        <div class="simple-meaning">An official in their final period</div>
+                        <div class="bengali-meaning">ক্ষমতা হস্তান্তরের আগে দুর্বল শাসক</div>
+                    </div>
+                    <div class="example">The lame-duck president struggled to pass any new laws.</div>
+                </div>
+                <div class="term-card">
+                    <div class="term-name">Multilateral</div>
+                    <div class="pronunciation">/মাল-টি-ল্যা-টা-রাল/</div>
+                    <div class="meaning">
+                        <div class="simple-meaning">Involving multiple countries</div>
+                        <div class="bengali-meaning">বহুপাক্ষিক</div>
+                    </div>
+                    <div class="example">The issue requires a multilateral approach involving all regional powers.</div>
+                </div>
+                <div class="term-card">
+                    <div class="term-name">Defy</div>
+                    <div class="pronunciation">/ডি-ফাই/</div>
+                    <div class="meaning">
+                        <div class="simple-meaning">Disobey / Challenge</div>
+                        <div class="bengali-meaning">অমান্য করা / উপেক্ষা করা</div>
+                    </div>
+                    <div class="example">The protesters defied the government's ban on public gatherings.</div>
+                </div>
+                <div class="term-card">
+                    <div class="term-name">De facto</div>
+                    <div class="pronunciation">/ডি ফ্যাক-টো/</div>
+                    <div class="meaning">
+                        <div class="simple-meaning">In fact / In reality</div>
+                        <div class="bengali-meaning">কার্যত / বাস্তবে (আইনত নয়)</div>
+                    </div>
+                    <div class="example">He is the de facto leader of the country.</div>
+                </div>
+                <div class="term-card">
+                    <div class="term-name">Echelon</div>
+                    <div class="pronunciation">/এ-শে-লন/</div>
+                    <div class="meaning">
+                        <div class="simple-meaning">Level / Rank</div>
+                        <div class="bengali-meaning">স্তর / ধাপ (সংগঠনের)</div>
+                    </div>
+                    <div class="example">The decision was made at the highest echelons of the government.</div>
+                </div>
+                <div class="term-card">
+                    <div class="term-name">Status quo</div>
+                    <div class="pronunciation">/স্ট্যা-টাস কু-ও/</div>
+                    <div class="meaning">
+                        <div class="simple-meaning">Existing state of affairs</div>
+                        <div class="bengali-meaning">স্থিতাবস্থা / যেমন আছে তেমন</div>
+                    </div>
+                    <div class="example">The new leadership wants to challenge the existing status quo.</div>
+                </div>
+                <div class="term-card">
+                    <div class="term-name">Gerrymandering</div>
+                    <div class="pronunciation">/জেরি-ম্যান্ডা-রিং/</div>
+                    <div class="meaning">
+                        <div class="simple-meaning">Manipulating voting districts</div>
+                        <div class="bengali-meaning">নির্বাচনী এলাকার সীমানা পরিবর্তন করা</div>
+                    </div>
+                    <div class="example">The ruling party was accused of gerrymandering to ensure its victory.</div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Politics, Government & Diplomacy (Part 3) -->
+        <div class="section" id="politics-part3">
+            <div class="section-header">রাজনীতি, সরকার ও কূটনীতি (পর্ব ৩) - ১০ শব্দ</div>
+            <div class="term-grid">
+                <div class="term-card">
+                    <div class="term-name">Abdicate</div>
+                    <div class="pronunciation">/অ্যাব-ডি-কেট/</div>
+                    <div class="meaning">
+                        <div class="simple-meaning">Resign from the throne</div>
+                        <div class="bengali-meaning">সিংহাসন ত্যাগ করা</div>
+                    </div>
+                    <div class="example">The king was forced to abdicate in favor of his son.</div>
+                </div>
+                <div class="term-card">
+                    <div class="term-name">Amnesty</div>
+                    <div class="pronunciation">/অ্যাম-নেস-টি/</div>
+                    <div class="meaning">
+                        <div class="simple-meaning">General pardon</div>
+                        <div class="bengali-meaning">সাধারণ ক্ষমা</div>
+                    </div>
+                    <div class="example">The government granted an amnesty to all political prisoners.</div>
+                </div>
+                <div class="term-card">
+                    <div class="term-name">Bureaucracy</div>
+                    <div class="pronunciation">/বিউ-রো-ক্র্যা-সি/</div>
+                    <div class="meaning">
+                        <div class="simple-meaning">Complex official system</div>
+                        <div class="bengali-meaning">আমলাতন্ত্র</div>
+                    </div>
+                    <div class="example">Many people complain about the inefficiency of the government bureaucracy.</div>
+                </div>
+                <div class="term-card">
+                    <div class="term-name">Censure</div>
+                    <div class="pronunciation">/সেন-শার/</div>
+                    <div class="meaning">
+                        <div class="simple-meaning">Formal disapproval</div>
+                        <div class="bengali-meaning">আনুষ্ঠানিক নিন্দা বা তিরস্কার</div>
+                    </div>
+                    <div class="example">The opposition passed a motion of censure against the minister.</div>
+                </div>
+                <div class="term-card">
+                    <div class="term-name">Demagogue</div>
+                    <div class="pronunciation">/ডে-মা-গগ/</div>
+                    <div class="meaning">
+                        <div class="simple-meaning">Populist leader appealing to emotions</div>
+                        <div class="bengali-meaning">বক্তৃতাবাগীশ নেতা (যে আবেগে সুড়সুড়ি দেয়)</div>
+                    </div>
+                    <div class="example">The demagogue rose to power by exploiting people's fears and prejudices.</div>
+                </div>
+                <div class="term-card">
+                    <div class="term-name">Nepotism</div>
+                    <div class="pronunciation">/নে-পো-টি-জম/</div>
+                    <div class="meaning">
+                        <div class="simple-meaning">Favoritism to relatives</div>
+                        <div class="bengali-meaning">স্বজনপ্রীতি</div>
+                    </div>
+                    <div class="example">He was accused of nepotism for appointing his brother to a key position.</div>
+                </div>
+                <div class="term-card">
+                    <div class="term-name">Populism</div>
+                    <div class="pronunciation">/প-পিউ-লি-জম/</div>
+                    <div class="meaning">
+                        <div class="simple-meaning">Appealing to ordinary people</div>
+                        <div class="bengali-meaning">জনতুষ্টিবাদ / লোকরঞ্জনবাদ</div>
+                    </div>
+                    <div class="example">Populism has been on the rise across Europe.</div>
+                </div>
+                <div class="term-card">
+                    <div class="term-name">Scapegoat</div>
+                    <div class="pronunciation">/স্কেইপ-গোট/</div>
+                    <div class="meaning">
+                        <div class="simple-meaning">Someone to blame</div>
+                        <div class="bengali-meaning">বলির পাঁঠা</div>
+                    </div>
+                    <div class="example">The manager was made a scapegoat for the company's failure.</div>
+                </div>
+                <div class="term-card">
+                    <div class="term-name">Stalemate</div>
+                    <div class="pronunciation">/স্টেইল-মেট/</div>
+                    <div class="meaning">
+                        <div class="simple-meaning">Deadlock / Impasse</div>
+                        <div class="bengali-meaning">অচলবস্থা</div>
+                    </div>
+                    <div class="example">The peace talks have reached a stalemate.</div>
+                </div>
+                <div class="term-card">
+                    <div class="term-name">Usurp</div>
+                    <div class="pronunciation">/ইউ-সার্প/</div>
+                    <div class="meaning">
+                        <div class="simple-meaning">Seize power illegally</div>
+                        <div class="bengali-meaning">ক্ষমতা জবরদখল করা</div>
+                    </div>
+                    <div class="example">The general attempted to usurp the throne.</div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Economics, Finance & Business (Part 1) -->
+        <div class="section" id="economics-part1">
+            <div class="section-header">অর্থনীতি, অর্থ ও ব্যবসা (পর্ব ১) - ২০ শব্দ</div>
+            <div class="term-grid">
+                <div class="term-card">
+                    <div class="term-name">Fiscal</div>
+                    <div class="pronunciation">/ফিস-ক্যাল/</div>
+                    <div class="meaning">
+                        <div class="simple-meaning">Related to government revenue</div>
+                        <div class="bengali-meaning">রাজস্ব সংক্রান্ত</div>
+                    </div>
+                    <div class="example">The government announced a new fiscal policy to boost the economy.</div>
+                </div>
+                <div class="term-card">
+                    <div class="term-name">Monetary</div>
+                    <div class="pronunciation">/ম-নি-টা-রি/</div>
+                    <div class="meaning">
+                        <div class="simple-meaning">Related to money supply</div>
+                        <div class="bengali-meaning">মুদ্রা সংক্রান্ত</div>
+                    </div>
+                    <div class="example">The central bank is tightening its monetary policy to control inflation.</div>
+                </div>
+                <div class="term-card">
+                    <div class="term-name">Austerity</div>
+                    <div class="pronunciation">/অস-টেরি-টি/</div>
+                    <div class="meaning">
+                        <div class="simple-meaning">Spending cuts</div>
+                        <div class="bengali-meaning">ব্যয় সংকোচন</div>
+                    </div>
+                    <div class="example">The austerity measures led to widespread protests.</div>
+                </div>
+                <div class="term-card">
+                    <div class="term-name">Inflation</div>
+                    <div class="pronunciation">/ইন-ফ্লেই-শন/</div>
+                    <div class="meaning">
+                        <div class="simple-meaning">Price increases</div>
+                        <div class="bengali-meaning">মুদ্রাস্ফীতি</div>
+                    </div>
+                    <div class="example">Soaring food prices are driving up inflation.</div>
+                </div>
+                <div class="term-card">
+                    <div class="term-name">Deficit</div>
+                    <div class="pronunciation">/ডে-ফি-সিট/</div>
+                    <div class="meaning">
+                        <div class="simple-meaning">Shortfall</div>
+                        <div class="bengali-meaning">ঘাটতি</div>
+                    </div>
+                    <div class="example">The country is struggling with a large budget deficit.</div>
+                </div>
+                <div class="term-card">
+                    <div class="term-name">Surplus</div>
+                    <div class="pronunciation">/সার-প্লাস/</div>
+                    <div class="meaning">
+                        <div class="simple-meaning">Excess</div>
+                        <div class="bengali-meaning">উদ্বৃত্ত</div>
+                    </div>
+                    <div class="example">Japan continues to run a significant trade surplus with the US.</div>
+                </div>
+                <div class="term-card">
+                    <div class="term-name">Bailout</div>
+                    <div class="pronunciation">/বেইল-আউট/</div>
+                    <div class="meaning">
+                        <div class="simple-meaning">Financial rescue</div>
+                        <div class="bengali-meaning">আর্থিক উদ্ধার / পরিত্রাণ</div>
+                    </div>
+                    <div class="example">The government provided a massive bailout to the failing bank.</div>
+                </div>
+                <div class="term-card">
+                    <div class="term-name">Liquidity</div>
+                    <div class="pronunciation">/লি-কুই-ডি-টি/</div>
+                    <div class="meaning">
+                        <div class="simple-meaning">Available cash</div>
+                        <div class="bengali-meaning">তারল্য / নগদ অর্থ</div>
+                    </div>
+                    <div class="example">The central bank injected more liquidity into the financial system.</div>
+                </div>
+                <div class="term-card">
+                    <div class="term-name">Bullish</div>
+                    <div class="pronunciation">/বু-লিশ/</div>
+                    <div class="meaning">
+                        <div class="simple-meaning">Optimistic (about market)</div>
+                        <div class="bengali-meaning">আশাবাদী (শেয়ার বাজার)</div>
+                    </div>
+                    <div class="example">Investors are bullish about the company's future prospects.</div>
+                </div>
+                <div class="term-card">
+                    <div class="term-name">Bearish</div>
+                    <div class="pronunciation">/বেয়া-রিশ/</div>
+                    <div class="meaning">
+                        <div class="simple-meaning">Pessimistic (about market)</div>
+                        <div class="bengali-meaning">হতাশাবাদী (শেয়ার বাজার)</div>
+                    </div>
+                    <div class="example">The market has a bearish outlook for the next quarter.</div>
+                </div>
+                <div class="term-card">
+                    <div class="term-name">Volatility</div>
+                    <div class="pronunciation">/ভ-লা-টি-লি-টি/</div>
+                    <div class="meaning">
+                        <div class="simple-meaning">Instability / Unpredictability</div>
+                        <div class="bengali-meaning">অস্থিতিশীলতা / ঘন ঘন পরিবর্তন</div>
+                    </div>
+                    <div class="example">The stock market is experiencing high volatility this week.</div>
+                </div>
+                <div class="term-card">
+                    <div class="term-name">Leverage</div>
+                    <div class="pronunciation">/লে-ভা-রেজ/</div>
+                    <div class="meaning">
+                        <div class="simple-meaning">Using borrowed money</div>
+                        <div class="bengali-meaning">ধার করা অর্থ ব্যবহার করে বিনিয়োগ</div>
+                    </div>
+                    <div class="example">The company used leverage to finance its expansion.</div>
+                </div>
+                <div class="term-card">
+                    <div class="term-name">Subsidy</div>
+                    <div class="pronunciation">/সাব-সি-ডি/</div>
+                    <div class="meaning">
+                        <div class="simple-meaning">Financial aid / Grant</div>
+                        <div class="bengali-meaning">ভর্তুকি</div>
+                    </div>
+                    <div class="example">The government provides a subsidy on fuel and fertilizer.</div>
+                </div>
+                <div class="term-card">
+                    <div class="term-name">Tariff</div>
+                    <div class="pronunciation">/ট্যা-রিফ/</div>
+                    <div class="meaning">
+                        <div class="simple-meaning">Tax on imports</div>
+                        <div class="bengali-meaning">আমদানি শুল্ক</div>
+                    </div>
+                    <div class="example">A new tariff was imposed on imported steel.</div>
+                </div>
+                <div class="term-card">
+                    <div class="term-name">Stagnation</div>
+                    <div class="pronunciation">/স্ট্যাগ-নেই-শন/</div>
+                    <div class="meaning">
+                        <div class="simple-meaning">Lack of growth</div>
+                        <div class="bengali-meaning">স্থবিরতা / অচলাবস্থা</div>
+                    </div>
+                    <div class="example">The economy has been in a state of stagnation for two years.</div>
+                </div>
+                <div class="term-card">
+                    <div class="term-name">Procurement</div>
+                    <div class="pronunciation">/প্রো-কিউর-মেন্ট/</div>
+                    <div class="meaning">
+                        <div class="simple-meaning">Acquisition / Buying</div>
+                        <div class="bengali-meaning">সংগ্রহ / ক্রয়</div>
+                    </div>
+                    <div class="example">The government has reformed its public procurement process.</div>
+                </div>
+                <div class="term-card">
+                    <div class="term-name">Consortium</div>
+                    <div class="pronunciation">/কন-সোর-টি-য়াম/</div>
+                    <div class="meaning">
+                        <div class="simple-meaning">Group of companies</div>
+                        <div class="bengali-meaning">কয়েকটি কোম্পানির জোট</div>
+                    </div>
+                    <div class="example">A consortium of international companies won the bid for the project.</div>
+                </div>
+                <div class="term-card">
+                    <div class="term-name">Recession</div>
+                    <div class="pronunciation">/রি-সেশ-ন/</div>
+                    <div class="meaning">
+                        <div class="simple-meaning">Economic downturn</div>
+                        <div class="bengali-meaning">অর্থনৈতিক মন্দা</div>
+                    </div>
+                    <div class="example">Economists are debating whether the country is heading for a recession.</div>
+                </div>
+                <div class="term-card">
+                    <div class="term-name">Dividend</div>
+                    <div class="pronunciation">/ডি-ভি-ডেন্ড/</div>
+                    <div class="meaning">
+                        <div class="simple-meaning">Share of profit</div>
+                        <div class="bengali-meaning">লভ্যাংশ</div>
+                    </div>
+                    <div class="example">The company announced a higher-than-expected dividend for its shareholders.</div>
+                </div>
+                <div class="term-card">
+                    <div class="term-name">Equity</div>
+                    <div class="pronunciation">/ইকুই-টি/</div>
+                    <div class="meaning">
+                        <div class="simple-meaning">Ownership / Shares</div>
+                        <div class="bengali-meaning">মালিকানা / শেয়ার</div>
+                    </div>
+                    <div class="example">He sold his equity in the company for a huge profit.</div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Economics, Finance & Business (Part 2) -->
+        <div class="section" id="economics-part2">
+            <div class="section-header">অর্থনীতি, অর্থ ও ব্যবসা (পর্ব ২) - ২০ শব্দ</div>
+            <div class="term-grid">
+                <div class="term-card">
+                    <div class="term-name">Stimulus</div>
+                    <div class="pronunciation">/স্টি-মিউ-লাস/</div>
+                    <div class="meaning">
+                        <div class="simple-meaning">Boost / Incentive</div>
+                        <div class="bengali-meaning">উদ্দীপনা / প্রণোদনা</div>
+                    </div>
+                    <div class="example">The government launched a stimulus package to revive the economy.</div>
+                </div>
+                <div class="term-card">
+                    <div class="term-name">Merger</div>
+                    <div class="pronunciation">/মার-জার/</div>
+                    <div class="meaning">
+                        <div class="simple-meaning">Joining / Combination</div>
+                        <div class="bengali-meaning">একত্রীকরণ (দুই কোম্পানির)</div>
+                    </div>
+                    <div class="example">The merger of the two tech giants created a new market leader.</div>
+                </div>
+                <div class="term-card">
+                    <div class="term-name">Acquisition</div>
+                    <div class="pronunciation">/অ্যাকুই-জি-শন/</div>
+                    <div class="meaning">
+                        <div class="simple-meaning">Purchase / Takeover</div>
+                        <div class="bengali-meaning">অধিগ্রহণ (এক কোম্পানি দ্বারা অন্যটি)</div>
+                    </div>
+                    <div class="example">The company announced its acquisition of a smaller rival.</div>
+                </div>
+                <div class="term-card">
+                    <div class="term-name">IPO</div>
+                    <div class="pronunciation">/Initial Public Offering/</div>
+                    <div class="meaning">
+                        <div class="simple-meaning">Stock market launch</div>
+                        <div class="bengali-meaning">প্রাথমিক গণপ্রস্তাব (শেয়ার বাজারে)</div>
+                    </div>
+                    <div class="example">The tech startup is planning to go for an IPO next year.</div>
+                </div>
+                <div class="term-card">
+                    <div class="term-name">Securities</div>
+                    <div class="pronunciation">/সে-কিউ-রি-টিজ/</div>
+                    <div class="meaning">
+                        <div class="simple-meaning">Stocks and bonds</div>
+                        <div class="bengali-meaning">শেয়ার ও বন্ডের মতো আর্থিক সম্পদ</div>
+                    </div>
+                    <div class="example">He invests heavily in government securities.</div>
+                </div>
+                <div class="term-card">
+                    <div class="term-name">Commodities</div>
+                    <div class="pronunciation">/ক-ম-ডি-টিজ/</div>
+                    <div class="meaning">
+                        <div class="simple-meaning">Raw materials (oil, gold)</div>
+                        <div class="bengali-meaning">পণ্য (চাল, ডাল, তেল, সোনা)</div>
+                    </div>
+                    <div class="example">The price of essential commodities has been rising.</div>
+                </div>
+                <div class="term-card">
+                    <div class="term-name">Bubble</div>
+                    <div class="pronunciation">/বাবল/</div>
+                    <div class="meaning">
+                        <div class="simple-meaning">Overpriced asset market</div>
+                        <div class="bengali-meaning">বুদবুদ (সম্পদের অতিমূল্যায়ন)</div>
+                    </div>
+                    <div class="example">The country's real estate market looks like it's in a bubble.</div>
+                </div>
+                <div class="term-card">
+                    <div class="term-name">Insolvency</div>
+                    <div class="pronunciation">/ইন-সল-ভেন-সি/</div>
+                    <div class="meaning">
+                        <div class="simple-meaning">Inability to pay debts</div>
+                        <div class="bengali-meaning">দেউলিয়াত্ব</div>
+                    </div>
+                    <div class="example">The company filed for insolvency after years of losses.</div>
+                </div>
+                <div class="term-card">
+                    <div class="term-name">Revenue</div>
+                    <div class="pronunciation">/রে-ভে-নিউ/</div>
+                    <div class="meaning">
+                        <div class="simple-meaning">Income</div>
+                        <div class="bengali-meaning">রাজস্ব / আয়</div>
+                    </div>
+                    <div class="example">The company's revenue increased by 20% in the last quarter.</div>
+                </div>
+                <div class="term-card">
+                    <div class="term-name">Expenditure</div>
+                    <div class="pronunciation">/এক্স-পেন-ডি-চার/</div>
+                    <div class="meaning">
+                        <div class="simple-meaning">Spending / Costs</div>
+                        <div class="bengali-meaning">ব্যয় / খরচ</div>
+                    </div>
+                    <div class="example">The government is trying to cut public expenditure.</div>
+                </div>
+                <div class="term-card">
+                    <div class="term-name">Headwinds</div>
+                    <div class="pronunciation">/হেড-উইন্ডস/</div>
+                    <div class="meaning">
+                        <div class="simple-meaning">Forces slowing growth</div>
+                        <div class="bengali-meaning">প্রতিকূল পরিস্থিতি (অর্থনীতিতে)</div>
+                    </div>
+                    <div class="example">The company is facing strong economic headwinds.</div>
+                </div>
+                <div class="term-card">
+                    <div class="term-name">Tailwinds</div>
+                    <div class="pronunciation">/টেইল-উইন্ডস/</div>
+                    <div class="meaning">
+                        <div class="simple-meaning">Forces helping growth</div>
+                        <div class="bengali-meaning">অনুকূল পরিস্থিতি (অর্থনীতিতে)</div>
+                    </div>
+                    <div class="example">The industry is benefiting from technological tailwinds.</div>
+                </div>
+                <div class="term-card">
+                    <div class="term-name">Bottleneck</div>
+                    <div class="pronunciation">/বটল-নেক/</div>
+                    <div class="meaning">
+                        <div class="simple-meaning">Congestion / Obstruction</div>
+                        <div class="bengali-meaning">প্রতিবন্ধকতা / সরবরাহ সংকট</div>
+                    </div>
+                    <div class="example">Supply chain bottlenecks are causing delays and increasing costs.</div>
+                </div>
+                <div class="term-card">
+                    <div class="term-name">Conglomerate</div>
+                    <div class="pronunciation">/কন-গ্লো-মা-রেট/</div>
+                    <div class="meaning">
+                        <div class="simple-meaning">A multi-industry company</div>
+                        <div class="bengali-meaning">বিভিন্ন শিল্পের সমন্বয়ে গঠিত বড় কোম্পানি</div>
+                    </div>
+                    <div class="example">It is one of the largest industrial conglomerates in Asia.</div>
+                </div>
+                <div class="term-card">
+                    <div class="term-name">Antitrust</div>
+                    <div class="pronunciation">/অ্যান্টি-ট্রাস্ট/</div>
+                    <div class="meaning">
+                        <div class="simple-meaning">Anti-monopoly law</div>
+                        <div class="bengali-meaning">একচেটিয়া ব্যবসা বিরোধী আইন</div>
+                    </div>
+                    <div class="example">The tech giant is facing an antitrust investigation.</div>
+                </div>
+                <div class="term-card">
+                    <div class="term-name">Stakeholder</div>
+                    <div class="pronunciation">/স্টেক-হোল-ডার/</div>
+                    <div class="meaning">
+                        <div class="simple-meaning">Person with an interest</div>
+                        <div class="bengali-meaning">অংশীজন / স্বার্থ সংশ্লিষ্ট পক্ষ</div>
+                    </div>
+                    <div class="example">The company consulted with all stakeholders before making the decision.</div>
+                </div>
+                <div class="term-card">
+                    <div class="term-name">Outsource</div>
+                    <div class="pronunciation">/আউট-সোর্স/</div>
+                    <div class="meaning">
+                        <div class="simple-meaning">Contract work out</div>
+                        <div class="bengali-meaning">বাইরে থেকে কাজ করিয়ে নেওয়া</div>
+                    </div>
+                    <div class="example">Many companies outsource their customer service to other countries.</div>
+                </div>
+                <div class="term-card">
+                    <div class="term-name">Due diligence</div>
+                    <div class="pronunciation">/ডিউ ডি-লি-জেন্স/</div>
+                    <div class="meaning">
+                        <div class="simple-meaning">Necessary research</div>
+                        <div class="bengali-meaning">যথাযথ সতর্কতা ও অনুসন্ধান</div>
+                    </div>
+                    <div class="example">The firm conducted due diligence before investing in the startup.</div>
+                </div>
+                <div class="term-card">
+                    <div class="term-name">Capital flight</div>
+                    <div class="pronunciation">/ক্যা-পি-টাল ফ্লাইট/</div>
+                    <div class="meaning">
+                        <div class="simple-meaning">Rapid outflow of money</div>
+                        <div class="bengali-meaning">পুঁজি পাচার</div>
+                    </div>
+                    <div class="example">Political instability led to massive capital flight from the country.</div>
+                </div>
+                <div class="term-card">
+                    <div class="term-name">Viability</div>
+                    <div class="pronunciation">/ভায়া-বি-লি-টি/</div>
+                    <div class="meaning">
+                        <div class="simple-meaning">Feasibility / Workability</div>
+                        <div class="bengali-meaning">কার্যকারিতা / টিকে থাকার ক্ষমতা</div>
+                    </div>
+                    <div class="example">The consultants are assessing the long-term viability of the project.</div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Economics, Finance & Business (Part 3) -->
+        <div class="section" id="economics-part3">
+            <div class="section-header">অর্থনীতি, অর্থ ও ব্যবসা (পর্ব ৩) - ১০ শব্দ</div>
+            <div class="term-grid">
+                <div class="term-card">
+                    <div class="term-name">Arbitrage</div>
+                    <div class="pronunciation">/আর-বি-ট্রাজ/</div>
+                    <div class="meaning">
+                        <div class="simple-meaning">Simultaneous buy & sell</div>
+                        <div class="bengali-meaning">বিভিন্ন বাজারে মূল্যের পার্থক্য থেকে মুনাফা</div>
+                    </div>
+                    <div class="example">Traders use computers to perform arbitrage between different stock exchanges.</div>
+                </div>
+                <div class="term-card">
+                    <div class="term-name">Asset</div>
+                    <div class="pronunciation">/অ্যা-সেট/</div>
+                    <div class="meaning">
+                        <div class="simple-meaning">Property / Resource</div>
+                        <div class="bengali-meaning">সম্পদ</div>
+                    </div>
+                    <div class="example">The company has assets worth over a billion dollars.</div>
+                </div>
+                <div class="term-card">
+                    <div class="term-name">Liability</div>
+                    <div class="pronunciation">/লায়া-বি-লি-টি/</div>
+                    <div class="meaning">
+                        <div class="simple-meaning">Debt / Obligation</div>
+                        <div class="bengali-meaning">দায় / দেনা</div>
+                    </div>
+                    <div class="example">The company's liabilities are greater than its assets.</div>
+                </div>
+                <div class="term-card">
+                    <div class="term-name">Benchmark</div>
+                    <div class="pronunciation">/বেঞ্চ-মার্ক/</div>
+                    <div class="meaning">
+                        <div class="simple-meaning">Standard / Point of reference</div>
+                        <div class="bengali-meaning">মানদণ্ড / মাপকাঠি</div>
+                    </div>
+                    <div class="example">The new policy will be the benchmark for future reforms.</div>
+                </div>
+                <div class="term-card">
+                    <div class="term-name">Cartel</div>
+                    <div class="pronunciation">/কার-টেল/</div>
+                    <div class="meaning">
+                        <div class="simple-meaning">Group of producers fixing prices</div>
+                        <div class="bengali-meaning">উৎপাদকদের জোট (দাম নিয়ন্ত্রণের জন্য)</div>
+                    </div>
+                    <div class="example">The government is investigating the oil cartel for price fixing.</div>
+                </div>
+                <div class="term-card">
+                    <div class="term-name">Depreciation</div>
+                    <div class="pronunciation">/ডি-প্রে-সি-এই-শন/</div>
+                    <div class="meaning">
+                        <div class="simple-meaning">Decrease in value</div>
+                        <div class="bengali-meaning">অবচয় / মূল্য হ্রাস</div>
+                    </div>
+                    <div class="example">The currency has seen a sharp depreciation against the dollar.</div>
+                </div>
+                <div class="term-card">
+                    <div class="term-name">Embargo</div>
+                    <div class="pronunciation">/এম-বার-গো/</div>
+                    <div class="meaning">
+                        <div class="simple-meaning">Official ban on trade</div>
+                        <div class="bengali-meaning">বাণিজ্য নিষেধাজ্ঞা</div>
+                    </div>
+                    <div class="example">The US imposed an trade embargo on the country.</div>
+                </div>
+                <div class="term-card">
+                    <div class="term-name">Foreclosure</div>
+                    <div class="pronunciation">/ফোর-ক্লো-জার/</div>
+                    <div class="meaning">
+                        <div class="simple-meaning">Repossession of property</div>
+                        <div class="bengali-meaning">ঋণ পরিশোধে ব্যর্থতায় সম্পত্তি বাজেয়াপ্ত</div>
+                    </div>
+                    <div class="example">Many homeowners are facing foreclosure.</div>
+                </div>
+                <div class="term-card">
+                    <div class="term-name">Monopoly</div>
+                    <div class="pronunciation">/ম-ন-প-লি/</div>
+                    <div class="meaning">
+                        <div class="simple-meaning">Exclusive control</div>
+                        <div class="bengali-meaning">একচেটিয়া অধিকার</div>
+                    </div>
+                    <div class="example">The company has a virtual monopoly in the software market.</div>
+                </div>
+                <div class="term-card">
+                    <div class="term-name">Venture Capital</div>
+                    <div class="pronunciation">/ভেন-চার ক্যাপিটাল/</div>
+                    <div class="meaning">
+                        <div class="simple-meaning">Investment in startups</div>
+                        <div class="bengali-meaning">নতুন ব্যবসায় বিনিয়োগকারী পুঁজি</div>
+                    </div>
+                    <div class="example">The startup is looking for venture capital to fund its growth.</div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Analysis, Opinion & General Verbs (Part 1) -->
+        <div class="section" id="analysis-part1">
+            <div class="section-header">বিশ্লেষণ, মতামত ও সাধারণ ক্রিয়াপদ (পর্ব ১) - ১৫ শব্দ</div>
+            <div class="term-grid">
+                <div class="term-card">
+                    <div class="term-name">Tout</div>
+                    <div class="pronunciation">/টাউট/</div>
+                    <div class="meaning">
+                        <div class="simple-meaning">Praise / Promote enthusiastically</div>
+                        <div class="bengali-meaning">জোরালোভাবে প্রশংসা বা প্রচার করা</div>
+                    </div>
+                    <div class="example">The new phone is being touted as a revolution in technology.</div>
+                </div>
+                <div class="term-card">
+                    <div class="term-name">Moot</div>
+                    <div class="pronunciation">/মূট/</div>
+                    <div class="meaning">
+                        <div class="simple-meaning">Suggest / Propose</div>
+                        <div class="bengali-meaning">প্রস্তাব করা / উত্থাপন করা</div>
+                    </div>
+                    <div class="example">The idea of a four-day work week was mooted in the parliament.</div>
+                </div>
+                <div class="term-card">
+                    <div class="term-name">Bolster</div>
+                    <div class="pronunciation">/বোল-স্টার/</div>
+                    <div class="meaning">
+                        <div class="simple-meaning">Strengthen / Support</div>
+                        <div class="bengali-meaning">শক্তিশালী করা / সমর্থন দেওয়া</div>
+                    </div>
+                    <div class="example">The new evidence will bolster the prosecution's case.</div>
+                </div>
+                <div class="term-card">
+                    <div class="term-name">Underscore</div>
+                    <div class="pronunciation">/আন্ডার-স্কোর/</div>
+                    <div class="meaning">
+                        <div class="simple-meaning">Emphasize / Highlight</div>
+                        <div class="bengali-meaning">গুরুত্ব আরোপ করা / জোর দেওয়া</div>
+                    </div>
+                    <div class="example">The report underscores the need for immediate climate action.</div>
+                </div>
+                                <div class="term-card">
+                    <div class="term-name">Garner</div>
+                    <div class="pronunciation">/গার-নার/</div>
+                    <div class="meaning">
+                        <div class="simple-meaning">Gather / Collect</div>
+                        <div class="bengali-meaning">সংগ্রহ করা / অর্জন করা</div>
+                    </div>
+                    <div class="example">The petition has garnered over 100,000 signatures.</div>
+                </div>
+                <div class="term-card">
+                    <div class="term-name">Contend</div>
+                    <div class="pronunciation">/কন-টেন্ড/</div>
+                    <div class="meaning">
+                        <div class="simple-meaning">Argue / Claim</div>
+                        <div class="bengali-meaning">দাবি করা / যুক্তি দেওয়া</div>
+                    </div>
+                    <div class="example">The lawyer contended that his client was innocent.</div>
+                </div>
+                <div class="term-card">
+                    <div class="term-name">Reiterate</div>
+                    <div class="pronunciation">/রি-ই-টা-রেট/</div>
+                    <div class="meaning">
+                        <div class="simple-meaning">Repeat / Restate</div>
+                        <div class="bengali-meaning">পুনরাবৃত্তি করা</div>
+                    </div>
+                    <div class="example">The Prime Minister reiterated his commitment to fighting corruption.</div>
+                </div>
+                <div class="term-card">
+                    <div class="term-name">Posit</div>
+                    <div class="pronunciation">/প-জিট/</div>
+                    <div class="meaning">
+                        <div class="simple-meaning">Assume / Put forward as a fact</div>
+                        <div class="bengali-meaning">ধারণা করা / সত্য হিসেবে পেশ করা</div>
+                    </div>
+                    <div class="example">The study posits a direct link between pollution and respiratory diseases.</div>
+                </div>
+                <div class="term-card">
+                    <div class="term-name">Elucidate</div>
+                    <div class="pronunciation">/ই-লু-সি-ডেট/</div>
+                    <div class="meaning">
+                        <div class="simple-meaning">Explain / Make clear</div>
+                        <div class="bengali-meaning">পরিষ্কারভাবে ব্যাখ্যা করা</div>
+                    </div>
+                    <div class="example">The professor tried to elucidate the complex theory to his students.</div>
+                </div>
+                <div class="term-card">
+                    <div class="term-name">Dismantle</div>
+                    <div class="pronunciation">/ডিস-ম্যান-টল/</div>
+                    <div class="meaning">
+                        <div class="simple-meaning">Take apart / Demolish</div>
+                        <div class="bengali-meaning">ভেঙে ফেলা / বাতিল করা</div>
+                    </div>
+                    <div class="example">The government plans to dismantle the state-owned monopoly.</div>
+                </div>
+                <div class="term-card">
+                    <div class="term-name">Scrutinize</div>
+                    <div class="pronunciation">/স্ক্রু-টি-নাইজ/</div>
+                    <div class="meaning">
+                        <div class="simple-meaning">Examine closely</div>
+                        <div class="bengali-meaning">পুঙ্খানুপুঙ্খভাবে পরীক্ষা করা</div>
+                    </div>
+                    <div class="example">The committee will scrutinize the company's financial records.</div>
+                </div>
+                <div class="term-card">
+                    <div class="term-name">Invoke</div>
+                    <div class="pronunciation">/ইন-ভোক/</div>
+                    <div class="meaning">
+                        <div class="simple-meaning">Cite / Call upon</div>
+                        <div class="bengali-meaning">আহ্বান করা / উল্লেখ করা (আইন)</div>
+                    </div>
+                    <div class="example">The government invoked a special law to handle the emergency.</div>
+                </div>
+                <div class="term-card">
+                    <div class="term-name">Spur</div>
+                    <div class="pronunciation">/স্পার/</div>
+                    <div class="meaning">
+                        <div class="simple-meaning">Stimulate / Encourage</div>
+                        <div class="bengali-meaning">উৎসাহিত করা / প্রেরণা জোগানো</div>
+                    </div>
+                    <div class="example">The new policy is expected to spur economic growth.</div>
+                </div>
+                <div class="term-card">
+                    <div class="term-name">Curb</div>
+                    <div class="pronunciation">/কার্ব/</div>
+                    <div class="meaning">
+                        <div class="simple-meaning">Restrain / Control</div>
+                        <div class="bengali-meaning">দমন করা / নিয়ন্ত্রণ করা</div>
+                    </div>
+                    <div class="example">The city is taking measures to curb air pollution.</div>
+                </div>
+                <div class="term-card">
+                    <div class="term-name">Avert</div>
+                    <div class="pronunciation">/অ্যা-ভার্ট/</div>
+                    <div class="meaning">
+                        <div class="simple-meaning">Prevent / Avoid</div>
+                        <div class="bengali-meaning">এড়ানো / প্রতিরোধ করা</div>
+                    </div>
+                    <div class="example">Timely intervention by the UN helped to avert a major crisis.</div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Analysis, Opinion & General Verbs (Part 2) -->
+        <div class="section" id="analysis-part2">
+            <div class="section-header">বিশ্লেষণ, মতামত ও সাধারণ ক্রিয়াপদ (পর্ব ২) - ২০ শব্দ</div>
+            <div class="term-grid">
+                <div class="term-card">
+                    <div class="term-name">Advocate</div>
+                    <div class="pronunciation">/অ্যাড-ভো-কেট/</div>
+                    <div class="meaning">
+                        <div class="simple-meaning">Support / Promote</div>
+                        <div class="bengali-meaning">সমর্থন করা / ওকালতি করা</div>
+                    </div>
+                    <div class="example">He advocates for a more transparent and accountable government.</div>
+                </div>
+                <div class="term-card">
+                    <div class="term-name">Allude to</div>
+                    <div class="pronunciation">/অ্যা-লিউড টু/</div>
+                    <div class="meaning">
+                        <div class="simple-meaning">Refer to indirectly</div>
+                        <div class="bengali-meaning">পরোক্ষভাবে উল্লেখ করা</div>
+                    </div>
+                    <div class="example">The speaker alluded to the recent scandal without naming anyone.</div>
+                </div>
+                <div class="term-card">
+                    <div class="term-name">Cite</div>
+                    <div class="pronunciation">/সাইট/</div>
+                    <div class="meaning">
+                        <div class="simple-meaning">Quote / Refer to</div>
+                        <div class="bengali-meaning">উল্লেখ করা / উদ্ধৃত করা</div>
+                    </div>
+                    <div class="example">The article cited a recent study by the World Bank.</div>
+                </div>
+                <div class="term-card">
+                    <div class="term-name">Expound</div>
+                    <div class="pronunciation">/এক্স-পাউন্ড/</div>
+                    <div class="meaning">
+                        <div class="simple-meaning">Explain in detail</div>
+                        <div class="bengali-meaning">বিস্তারিত ব্যাখ্যা করা</div>
+                    </div>
+                    <div class="example">The professor expounded on his theory of economic development.</div>
+                </div>
+                <div class="term-card">
+                    <div class="term-name">Foreshadow</div>
+                    <div class="pronunciation">/ফোর-শ্যা-ডো/</div>
+                    <div class="meaning">
+                        <div class="simple-meaning">Indicate the future</div>
+                        <div class="bengali-meaning">পূর্বাভাষ দেওয়া</div>
+                    </div>
+                    <div class="example">The early protests foreshadowed the revolution that followed.</div>
+                </div>
+                <div class="term-card">
+                    <div class="term-name">Impede</div>
+                    <div class="pronunciation">/ইম-পিড/</div>
+                    <div class="meaning">
+                        <div class="simple-meaning">Hinder / Obstruct</div>
+                        <div class="bengali-meaning">বাধা দেওয়া / ব্যাহত করা</div>
+                    </div>
+                    <div class="example">Lack of funding is impeding the progress of the research.</div>
+                </div>
+                <div class="term-card">
+                    <div class="term-name">Lament</div>
+                    <div class="pronunciation">/ল্যা-মেন্ট/</div>
+                    <div class="meaning">
+                        <div class="simple-meaning">Express sadness / Regret</div>
+                        <div class="bengali-meaning">বিলাপ করা / দুঃখ প্রকাশ করা</div>
+                    </div>
+                    <div class="example">The author laments the decline of reading habits among the youth.</div>
+                </div>
+                <div class="term-card">
+                    <div class="term-name">Lionize</div>
+                    <div class="pronunciation">/লায়ো-নাইজ/</div>
+                    <div class="meaning">
+                        <div class="simple-meaning">Treat as a celebrity</div>
+                        <div class="bengali-meaning">মহিমান্বিত করা / অতি প্রশংসা করা</div>
+                    </div>
+                    <div class="example">The media tends to lionize athletes who win Olympic medals.</div>
+                </div>
+                <div class="term-card">
+                    <div class="term-name">Opine</div>
+                    <div class="pronunciation">/ও-পাইন/</div>
+                    <div class="meaning">
+                        <div class="simple-meaning">State as an opinion</div>
+                        <div class="bengali-meaning">মতামত দেওয়া</div>
+                    </div>
+                    <div class="example">He opined that the new policy would be difficult to implement.</div>
+                </div>
+                <div class="term-card">
+                    <div class="term-name">Rebuff</div>
+                    <div class="pronunciation">/রি-বাফ/</div>
+                    <div class="meaning">
+                        <div class="simple-meaning">Reject / Snub</div>
+                        <div class="bengali-meaning">প্রত্যাখ্যান করা / পাত্তা না দেওয়া</div>
+                    </div>
+                    <div class="example">The company rebuffed the takeover offer from its rival.</div>
+                </div>
+                <div class="term-card">
+                    <div class="term-name">Repudiate</div>
+                    <div class="pronunciation">/রি-পিউ-ডি-এট/</div>
+                    <div class="meaning">
+                        <div class="simple-meaning">Disown / Reject as untrue</div>
+                        <div class="bengali-meaning">অস্বীকার করা / প্রত্যাখ্যান করা</div>
+                    </div>
+                    <div class="example">The minister repudiated the allegations of corruption.</div>
+                </div>
+                <div class="term-card">
+                    <div class="term-name">Stipulate</div>
+                    <div class="pronunciation">/স্টি-পিউ-লেট/</div>
+                    <div class="meaning">
+                        <div class="simple-meaning">Specify a condition</div>
+                        <div class="bengali-meaning">শর্ত নির্ধারণ করা</div>
+                    </div>
+                    <div class="example">The contract stipulates that the work must be completed by December.</div>
+                </div>
+                <div class="term-card">
+                    <div class="term-name">Subvert</div>
+                    <div class="pronunciation">/সাব-ভার্ট/</div>
+                    <div class="meaning">
+                        <div class="simple-meaning">Undermine / Destabilize</div>
+                        <div class="bengali-meaning">ধ্বংস করা / অস্থিতিশীল করা</div>
+                    </div>
+                    <div class="example">The group was accused of trying to subvert the government.</div>
+                </div>
+                <div class="term-card">
+                    <div class="term-name">Vie</div>
+                    <div class="pronunciation">/ভাই/</div>
+                    <div class="meaning">
+                        <div class="simple-meaning">Compete eagerly</div>
+                        <div class="bengali-meaning">তীব্র প্রতিযোগিতা করা</div>
+                    </div>
+                    <div class="example">Several companies are vying for the lucrative government contract.</div>
+                </div>
+                <div class="term-card">
+                    <div class="term-name">Waver</div>
+                    <div class="pronunciation">/ওয়ে-ভার/</div>
+                    <div class="meaning">
+                        <div class="simple-meaning">Be indecisive / Hesitate</div>
+                        <div class="bengali-meaning">দ্বিধা করা / ইতস্তত করা</div>
+                    </div>
+                    <div class="example">His support for the cause never wavered.</div>
+                </div>
+                <div class="term-card">
+                    <div class="term-name">Chronicle</div>
+                    <div class="pronunciation">/ক্র-নি-কল/</div>
+                    <div class="meaning">
+                        <div class="simple-meaning">Record events in order</div>
+                        <div class="bengali-meaning">ধারাবাহিকভাবে লিপিবদ্ধ করা</div>
+                    </div>
+                    <div class="example">The book chronicles the rise and fall of the ancient empire.</div>
+                </div>
+                <div class="term-card">
+                    <div class="term-name">Dissect</div>
+                    <div class="pronunciation">/ডাই-সেক্ট/</div>
+                    <div class="meaning">
+                        <div class="simple-meaning">Analyze in detail</div>
+                        <div class="bengali-meaning">পুঙ্খানুপুঙ্খভাবে বিশ্লেষণ করা</div>
+                    </div>
+                    <div class="example">The documentary dissects the causes of the financial crisis.</div>
+                </div>
+                <div class="term-card">
+                    <div class="term-name">Emulate</div>
+                    <div class="pronunciation">/এম-ইউ-লেট/</div>
+                    <div class="meaning">
+                        <div class="simple-meaning">Imitate / Copy</div>
+                        <div class="bengali-meaning">অনুকরণ করা</div>
+                    </div>
+                    <div class="example">The country is trying to emulate the success of its neighbors.</div>
+                </div>
+                <div class="term-card">
+                    <div class="term-name">Downplay</div>
+                    <div class="pronunciation">/ডাউন-প্লে/</div>
+                    <div class="meaning">
+                        <div class="simple-meaning">Minimize the importance of</div>
+                        <div class="bengali-meaning">গুরুত্ব কমিয়ে দেখানো</div>
+                    </div>
+                    <div class="example">The government tried to downplay the severity of the economic crisis.</div>
+                </div>
+                <div class="term-card">
+                    <div class="term-name">Preclude</div>
+                    <div class="pronunciation">/প্রি-ক্লুড/</div>
+                    <div class="meaning">
+                        <div class="simple-meaning">Prevent from happening</div>
+                        <div class="bengali-meaning">অসম্ভব করে তোলা / নিবারণ করা</div>
+                    </div>
+                    <div class="example">A lack of evidence may preclude a conviction in this case.</div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Conflict, Law & Social Issues (Part 1) -->
+        <div class="section" id="conflict-part1">
+            <div class="section-header">সংঘাত, আইন ও সামাজিক বিষয় (পর্ব ১) - ১৫ শব্দ</div>
+            <div class="term-grid">
+                <div class="term-card">
+                    <div class="term-name">Probe</div>
+                    <div class="pronunciation">/প্রোব/</div>
+                    <div class="meaning">
+                        <div class="simple-meaning">Investigate</div>
+                        <div class="bengali-meaning">তদন্ত করা</div>
+                    </div>
+                    <div class="example">The police have launched a probe into the incident.</div>
+                </div>
+                <div class="term-card">
+                    <div class="term-name">Allege</div>
+                    <div class="pronunciation">/অ্যা-লেজ/</div>
+                    <div class="meaning">
+                        <div class="simple-meaning">Claim without proof</div>
+                        <div class="bengali-meaning">প্রমাণ ছাড়া অভিযোগ করা</div>
+                    </div>
+                    <div class="example">He is alleged to have accepted bribes.</div>
+                </div>
+                <div class="term-card">
+                    <div class="term-name">Perpetrator</div>
+                    <div class="pronunciation">/পার-পে-ট্রেই-টর/</div>
+                    <div class="meaning">
+                        <div class="simple-meaning">Offender / Criminal</div>
+                        <div class="bengali-meaning">অপরাধী / দোষী ব্যক্তি</div>
+                    </div>
+                    <div class="example">The perpetrators of this heinous crime must be brought to justice.</div>
+                </div>
+                <div class="term-card">
+                    <div class="term-name">Acquit</div>
+                    <div class="pronunciation">/অ্যা-কুইট/</div>
+                    <div class="meaning">
+                        <div class="simple-meaning">Find not guilty</div>
+                        <div class="bengali-meaning">বেকসুর খালাস দেওয়া</div>
+                    </div>
+                    <div class="example">The court acquitted all the defendants due to lack of evidence.</div>
+                </div>
+                <div class="term-card">
+                    <div class="term-name">Indictment</div>
+                    <div class="pronunciation">/ইন-ডাইট-মেন্ট/</div>
+                    <div class="meaning">
+                        <div class="simple-meaning">Formal accusation</div>
+                        <div class="bengali-meaning">আনুষ্ঠানিক অভিযোগপত্র</div>
+                    </div>
+                    <div class="example">The grand jury issued an indictment against the former CEO.</div>
+                </div>
+                <div class="term-card">
+                    <div class="term-name">Litigation</div>
+                    <div class="pronunciation">/লি-টি-গেই-শন/</div>
+                    <div class="meaning">
+                        <div class="simple-meaning">Lawsuit / Legal action</div>
+                        <div class="bengali-meaning">মামলা / মোকদ্দমা</div>
+                    </div>
+                    <div class="example">The company is facing litigation from its former employees.</div>
+                </div>
+                <div class="term-card">
+                    <div class="term-name">Crackdown</div>
+                    <div class="pronunciation">/ক্র্যাক-ডাউন/</div>
+                    <div class="meaning">
+                        <div class="simple-meaning">Severe measures</div>
+                        <div class="bengali-meaning">কঠোর ব্যবস্থা গ্রহণ / দমন অভিযান</div>
+                    </div>
+                    <div class="example">The government has launched a crackdown on illegal immigration.</div>
+                </div>
+                <div class="term-card">
+                    <div class="term-name">Backlash</div>
+                    <div class="pronunciation">/ব্যাক-ল্যাশ/</div>
+                    <div class="meaning">
+                        <div class="simple-meaning">Strong negative reaction</div>
+                        <div class="bengali-meaning">তীব্র নেতিবাচক প্রতিক্রিয়া</div>
+                    </div>
+                    <div class="example">The new law sparked a severe backlash from the public.</div>
+                </div>
+                <div class="term-card">
+                    <div class="term-name">Unrest</div>
+                    <div class="pronunciation">/আন-রেস্ট/</div>
+                    <div class="meaning">
+                        <div class="simple-meaning">Turmoil / Disturbance</div>
+                        <div class="bengali-meaning">অস্থিরতা / অশান্তি</div>
+                    </div>
+                    <div class="example">The capital city is experiencing a period of civil unrest.</div>
+                </div>
+                <div class="term-card">
+                    <div class="term-name">Marginalized</div>
+                    <div class="pronunciation">/মার-জি-না-লাইজড/</div>
+                    <div class="meaning">
+                        <div class="simple-meaning">Sidelined / Disadvantaged</div>
+                        <div class="bengali-meaning">প্রান্তিক / সুবিধাবঞ্চিত</div>
+                    </div>
+                    <div class="example">The new policy aims to help marginalized communities.</div>
+                </div>
+                <div class="term-card">
+                    <div class="term-name">Demographics</div>
+                    <div class="pronunciation">/ডে-মো-গ্র্যা-ফিক্স/</div>
+                    <div class="meaning">
+                        <div class="simple-meaning">Population data</div>
+                        <div class="bengali-meaning">জনসংখ্যা বিষয়ক তথ্য</div>
+                    </div>
+                    <div class="example">The country's changing demographics will have a huge impact on its economy.</div>
+                </div>
+                <div class="term-card">
+                    <div class="term-name">Insurgency</div>
+                    <div class="pronunciation">/ইন-সার-জেন-সি/</div>
+                    <div class="meaning">
+                        <div class="simple-meaning">Rebellion / Uprising</div>
+                        <div class="bengali-meaning">বিদ্রোহ</div>
+                    </div>
+                    <div class="example">The military is struggling to contain the insurgency in the northern region.</div>
+                </div>
+                <div class="term-card">
+                    <div class="term-name">Atrocity</div>
+                    <div class="pronunciation">/অ্যা-ট্র-সি-টি/</div>
+                    <div class="meaning">
+                        <div class="simple-meaning">Cruel act / Brutality</div>
+                        <div class="bengali-meaning">নৃশংসতা / ভয়াবহ নিষ্ঠুরতা</div>
+                    </div>
+                    <div class="example">The international court is investigating the alleged atrocities committed during the war.</div>
+                </div>
+                <div class="term-card">
+                    <div class="term-name">Disenfranchise</div>
+                    <div class="pronunciation">/ডিস-ইন-ফ্র্যান-চাইজ/</div>
+                    <div class="meaning">
+                        <div class="simple-meaning">Deprive of the right to vote</div>
+                        <div class="bengali-meaning">ভোটাধিকার থেকে বঞ্চিত করা</div>
+                    </div>
+                    <div class="example">The new law effectively disenfranchises a large portion of the minority population.</div>
+                </div>
+                <div class="term-card">
+                    <div class="term-name">Polarization</div>
+                    <div class="pronunciation">/পো-লা-রাই-জেই-শন/</div>
+                    <div class="meaning">
+                        <div class="simple-meaning">Division into two extremes</div>
+                        <div class="bengali-meaning">মেরুকরণ / দুই বিপরীত মেরুতে বিভাজন</div>
+                    </div>
+                    <div class="example">The debate has led to a deep political polarization within the country.</div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Conflict, Law & Social Issues (Part 2) -->
+        <div class="section" id="conflict-part2">
+            <div class="section-header">সংঘাত, আইন ও সামাজিক বিষয় (পর্ব ২) - ২০ শব্দ</div>
+            <div class="term-grid">
+                <div class="term-card">
+                    <div class="term-name">Aftermath</div>
+                    <div class="pronunciation">/আফ-টার-ম্যাথ/</div>
+                    <div class="meaning">
+                        <div class="simple-meaning">Consequences / After-effects</div>
+                        <div class="bengali-meaning">পরবর্তী পরিস্থিতি / পরিণাম</div>
+                    </div>
+                    <div class="example">In the aftermath of the earthquake, thousands were left homeless.</div>
+                </div>
+                <div class="term-card">
+                    <div class="term-name">Casualty</div>
+                    <div class="pronunciation">/ক্যা-জু-য়্যাল-টি/</div>
+                    <div class="meaning">
+                        <div class="simple-meaning">Victim / Fatality</div>
+                        <div class="bengali-meaning">হতাহত</div>
+                    </div>
+                    <div class="example">The report confirmed a high number of civilian casualties.</div>
+                </div>
+                <div class="term-card">
+                    <div class="term-name">Exodus</div>
+                    <div class="pronunciation">/এক্সো-ডাস/</div>
+                    <div class="meaning">
+                        <div class="simple-meaning">Mass departure</div>
+                        <div class="bengali-meaning">গণপ্রস্থান / দেশত্যাগ</div>
+                    </div>
+                    <div class="example">The war triggered a mass exodus of refugees to neighboring countries.</div>
+                </div>
+                <div class="term-card">
+                    <div class="term-name">Impunity</div>
+                    <div class="pronunciation">/ইম-পিউনি-টি/</div>
+                    <div class="meaning">
+                        <div class="simple-meaning">Exemption from punishment</div>
+                        <div class="bengali-meaning">শাস্তি থেকে অব্যাহতি / দায়মুক্তি</div>
+                    </div>
+                    <div class="example">The culture of impunity allows criminals to act without fear.</div>
+                </div>
+                <div class="term-card">
+                    <div class="term-name">Jurisdiction</div>
+                    <div class="pronunciation">/জু-রিস-ডিক-শন/</div>
+                    <div class="meaning">
+                        <div class="simple-meaning">Legal power / Authority</div>
+                        <div class="bengali-meaning">আইনগত এখতিয়ার</div>
+                    </div>
+                    <div class="example">The case falls outside the jurisdiction of this court.</div>
+                </div>
+                <div class="term-card">
+                    <div class="term-name">Precedent</div>
+                    <div class="pronunciation">/প্রে-সি-ডেন্ট/</div>
+                    <div class="meaning">
+                        <div class="simple-meaning">Earlier example / Model</div>
+                        <div class="bengali-meaning">নজির / পূর্ব-উদাহরণ</div>
+                    </div>
+                    <div class="example">The judge's ruling set a new legal precedent.</div>
+                </div>
+                <div class="term-card">
+                    <div class="term-name">Testimony</div>
+                    <div class="pronunciation">/টেস-টি-মো-নি/</div>
+                    <div class="meaning">
+                        <div class="simple-meaning">Evidence given by a witness</div>
+                        <div class="bengali-meaning">সাক্ষ্য</div>
+                    </div>
+                    <div class="example">The witness's testimony was crucial to the outcome of the trial.</div>
+                </div>
+                <div class="term-card">
+                    <div class="term-name">Verdict</div>
+                    <div class="pronunciation">/ভার-ডিক্ট/</div>
+                    <div class="meaning">
+                        <div class="simple-meaning">Judgement / Decision</div>
+                        <div class="bengali-meaning">রায় (আদালতের)</div>
+                    </div>
+                    <div class="example">The jury returned a guilty verdict after six hours of deliberation.</div>
+                </div>
+                <div class="term-card">
+                    <div class="term-name">Warrant</div>
+                    <div class="pronunciation">/ও-রেন্ট/</div>
+                    <div class="meaning">
+                        <div class="simple-meaning">Authorization / Justification</div>
+                        <div class="bengali-meaning">পরোয়ানা / অনুমোদন</div>
+                    </div>
+                    <div class="example">The police have a warrant for his arrest.</div>
+                </div>
+                <div class="term-card">
+                    <div class="term-name">Militia</div>
+                    <div class="pronunciation">/মি-লি-শা/</div>
+                    <div class="meaning">
+                        <div class="simple-meaning">Private army</div>
+                        <div class="bengali-meaning">বেসরকারী সশস্ত্র দল</div>
+                    </div>
+                    <div class="example">The government is trying to disarm the local militias.</div>
+                </div>
+                <div class="term-card">
+                    <div class="term-name">Discourse</div>
+                    <div class="pronunciation">/ডিস-কোর্স/</div>
+                    <div class="meaning">
+                        <div class="simple-meaning">Discussion / Debate</div>
+                        <div class="bengali-meaning">আলোচনা / বিতর্ক</div>
+                    </div>
+                    <div class="example">The book has significantly influenced the political discourse.</div>
+                </div>
+                <div class="term-card">
+                    <div class="term-name">Grievance</div>
+                    <div class="pronunciation">/গ্রি-ভান্স/</div>
+                    <div class="meaning">
+                        <div class="simple-meaning">Complaint / Injustice</div>
+                        <div class="bengali-meaning">অভিযোগ / অসন্তোষ</div>
+                    </div>
+                    <div class="example">The union presented a list of grievances to the management.</div>
+                </div>
+                <div class="term-card">
+                    <div class="term-name">Reprisal</div>
+                    <div class="pronunciation">/রি-প্রাই-জাল/</div>
+                    <div class="meaning">
+                        <div class="simple-meaning">Retaliation / Revenge</div>
+                        <div class="bengali-meaning">প্রতিশোধ / প্রতিহিংসামূলক ব্যবস্থা</div>
+                    </div>
+                    <div class="example">The villagers feared reprisals after the attack.</div>
+                </div>
+                <div class="term-card">
+                    <div class="term-name">Truce</div>
+                    <div class="pronunciation">/ট্রুস/</div>
+                    <div class="meaning">
+                        <div class="simple-meaning">Temporary peace / Ceasefire</div>
+                        <div class="bengali-meaning">সাময়িক যুদ্ধবিরতি</div>
+                    </div>
+                    <div class="example">Both sides agreed to a 48-hour truce for humanitarian aid.</div>
+                </div>
+                <div class="term-card">
+                    <div class="term-name">Embezzlement</div>
+                    <div class="pronunciation">/এম-বে-জল-মেন্ট/</div>
+                    <div class="meaning">
+                        <div class="simple-meaning">Theft of funds</div>
+                        <div class="bengali-meaning">তহবিল তছরুপ / আত্মসাৎ</div>
+                    </div>
+                    <div class="example">The former manager was convicted of embezzlement.</div>
+                </div>
+                <div class="term-card">
+                    <div class="term-name">Perjury</div>
+                    <div class="pronunciation">/পার-জারি/</div>
+                    <div class="meaning">
+                        <div class="simple-meaning">Lying under oath</div>
+                        <div class="bengali-meaning">শপথ নিয়ে মিথ্যা বলা</div>
+                    </div>
+                    <div class="example">He was accused of committing perjury during his testimony.</div>
+                </div>
+                <div class="term-card">
+                    <div class="term-name">Belligerent</div>
+                    <div class="pronunciation">/বে-লি-জা-রেন্ট/</div>
+                    <div class="meaning">
+                        <div class="simple-meaning">Hostile / Aggressive nation</div>
+                        <div class="bengali-meaning">যুদ্ধরত বা আগ্রাসী রাষ্ট্র</div>
+                    </div>
+                    <div class="example">The two belligerent nations finally agreed to peace talks.</div>
+                </div>
+                <div class="term-card">
+                    <div class="term-name">Insurrection</div>
+                    <div class="pronunciation">/ইন-সা-রেক-শন/</div>
+                    <div class="meaning">
+                        <div class="simple-meaning">Violent uprising / Rebellion</div>
+                        <div class="bengali-meaning">সশস্ত্র বিদ্রোহ</div>
+                    </div>
+                    <div class="example">The government swiftly crushed the armed insurrection.</div>
+                </div>
+                <div class="term-card">
+                    <div class="term-name">Disparity</div>
+                    <div class="pronunciation">/ডিস-প্যা-রি-টি/</div>
+                    <div class="meaning">
+                        <div class="simple-meaning">Inequality / Difference</div>
+                        <div class="bengali-meaning">বৈষম্য / অসামঞ্জস্য</div>
+                    </div>
+                    <div class="example">There is a huge disparity in wealth between the rich and the poor.</div>
+                </div>
+                <div class="term-card">
+                    <div class="term-name">Systemic</div>
+                    <div class="pronunciation">/সিস-টে-মিক/</div>
+                    <div class="meaning">
+                        <div class="simple-meaning">Affecting the entire system</div>
+                        <div class="bengali-meaning">পদ্ধতিগত / যা পুরো ব্যবস্থাকে প্রভাবিত করে</div>
+                    </div>
+                    <div class="example">The report pointed out systemic failures in the banking sector.</div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Adjectives & Adverbs for Tone (Part 1) -->
+        <div class="section" id="adjectives-part1">
+            <div class="section-header">বিশেষণ ও ক্রিয়া-বিশেষণ (পর্ব ১) - ১৫ শব্দ</div>
+            <div class="term-grid">
+                <div class="term-card">
+                    <div class="term-name">Unprecedented</div>
+                    <div class="pronunciation">/আন-প্রে-সি-ডেন-টেড/</div>
+                    <div class="meaning">
+                        <div class="simple-meaning">Never done before</div>
+                        <div class="bengali-meaning">অভূতপূর্ব / নজিরবিহীন</div>
+                    </div>
+                    <div class="example">The world is facing an unprecedented health crisis.</div>
+                </div>
+                <div class="term-card">
+                    <div class="term-name">Nascent</div>
+                    <div class="pronunciation">/ন্যা-সেন্ট/</div>
+                    <div class="meaning">
+                        <div class="simple-meaning">Emerging / Developing</div>
+                        <div class="bengali-meaning">সদ্য জন্ম নেওয়া / প্রাথমিক পর্যায়ের</div>
+                    </div>
+                    <div class="example">The country's nascent democracy is still very fragile.</div>
+                </div>
+                <div class="term-card">
+                    <div class="term-name">Pervasive</div>
+                    <div class="pronunciation">/পার-ভেই-সিভ/</div>
+                    <div class="meaning">
+                        <div class="simple-meaning">Widespread / Prevalent</div>
+                        <div class="bengali-meaning">সর্বব্যাপী / বিস্তৃত</div>
+                    </div>
+                    <div class="example">Corruption has become a pervasive problem in the public sector.</div>
+                </div>
+                <div class="term-card">
+                    <div class="term-name">Precarious</div>
+                    <div class="pronunciation">/প্রি-কে-রি-য়াস/</div>
+                    <div class="meaning">
+                        <div class="simple-meaning">Uncertain / Insecure</div>
+                        <div class="bengali-meaning">অনিশ্চিত / ঝুঁকিপূর্ণ</div>
+                    </div>
+                    <div class="example">The peace agreement is in a precarious situation.</div>
+                </div>
+                <div class="term-card">
+                    <div class="term-name">Ostensibly</div>
+                    <div class="pronunciation">/অস-টেন-সিব-লি/</div>
+                    <div class="meaning">
+                        <div class="simple-meaning">Apparently / Seemingly</div>
+                        <div class="bengali-meaning">আপাতদৃষ্টিতে</div>
+                    </div>
+                    <div class="example">Ostensibly, the new law is about security, but many see it as a tool for control.</div>
+                </div>
+                <div class="term-card">
+                    <div class="term-name">Unequivocally</div>
+                    <div class="pronunciation">/আন-ই-কুই-ভো-কা-লি/</div>
+                    <div class="meaning">
+                        <div class="simple-meaning">Unambiguously / Clearly</div>
+                        <div class="bengali-meaning">দ্ব্যর্থহীনভাবে / স্পষ্টভাবে</div>
+                    </div>
+                    <div class="example">The president unequivocally condemned the attack.</div>
+                </div>
+                <div class="term-card">
+                    <div class="term-name">Robust</div>
+                    <div class="pronunciation">/রো-বাস্ট/</div>
+                    <div class="meaning">
+                        <div class="simple-meaning">Strong / Healthy</div>
+                        <div class="bengali-meaning">শক্তিশালী / মজবুত</div>
+                    </div>
+                    <div class="example">The economy has shown robust growth over the last year.</div>
+                </div>
+                <div class="term-card">
+                    <div class="term-name">Tenuous</div>
+                    <div class="pronunciation">/টে-নিউ-আস/</div>
+                    <div class="meaning">
+                        <div class="simple-meaning">Weak / Flimsy</div>
+                        <div class="bengali-meaning">দুর্বল / ঠুনকো</div>
+                    </div>
+                    <div class="example">The evidence linking him to the crime is tenuous at best.</div>
+                </div>
+                <div class="term-card">
+                    <div class="term-name">Pragmatic</div>
+                    <div class="pronunciation">/প্র্যাগ-ম্যা-টিক/</div>
+                    <div class="meaning">
+                        <div class="simple-meaning">Practical / Realistic</div>
+                        <div class="bengali-meaning">বাস্তবসম্মত / প্রায়োগিক</div>
+                    </div>
+                    <div class="example">The government needs to take a pragmatic approach to solve the problem.</div>
+                </div>
+                <div class="term-card">
+                    <div class="term-name">Pernicious</div>
+                    <div class="pronunciation">/পার-নি-শাস/</div>
+                    <div class="meaning">
+                        <div class="simple-meaning">Harmful / Destructive</div>
+                        <div class="bengali-meaning">ক্ষতিকর / ধ্বংসাত্মক</div>
+                    </div>
+                    <div class="example">The pernicious influence of fake news is a growing concern.</div>
+                </div>
+                <div class="term-card">
+                    <div class="term-name">Ephemeral</div>
+                    <div class="pronunciation">/ই-ফে-মে-রাল/</div>
+                    <div class="meaning">
+                        <div class="simple-meaning">Short-lived / Transitory</div>
+                        <div class="bengali-meaning">ক্ষণস্থায়ী</div>
+                    </div>
+                    <div class="example">The fame that comes from reality TV is often ephemeral.</div>
+                </div>
+                <div class="term-card">
+                    <div class="term-name">Contentious</div>
+                    <div class="pronunciation">/কন-টেন-শাস/</div>
+                    <div class="meaning">
+                        <div class="simple-meaning">Controversial / Disputed</div>
+                        <div class="bengali-meaning">বিতর্কিত</div>
+                    </div>
+                    <div class="example">The construction of the new dam is a highly contentious issue.</div>
+                </div>
+                <div class="term-card">
+                    <div class="term-name">Resilient</div>
+                    <div class="pronunciation">/রি-জি-লি-য়েন্ট/</div>
+                    <div class="meaning">
+                        <div class="simple-meaning">Tough / Able to recover quickly</div>
+                        <div class="bengali-meaning">সহনশীল / ঘাতসহ (দ্রুত পূর্বাবস্থায় ফেরা)</div>
+                    </div>
+                    <div class="example">The local community proved to be incredibly resilient in the face of the disaster.</div>
+                </div>
+                <div class="term-card">
+                    <div class="term-name">Ubiquitous</div>
+                    <div class="pronunciation">/ইউ-বি-কুই-টাস/</div>
+                    <div class="meaning">
+                        <div class="simple-meaning">Everywhere / Omnipresent</div>
+                        <div class="bengali-meaning">সর্বব্যাপী / সর্বত্র বিরাজমান</div>
+                    </div>
+                    <div class="example">Smartphones have become ubiquitous in modern society.</div>
+                </div>
+                <div class="term-card">
+                    <div class="term-name">Draconian</div>
+                    <div class="pronunciation">/ড্র্যা-কো-নি-য়ান/</div>
+                    <div class="meaning">
+                        <div class="simple-meaning">Extremely harsh / Severe</div>
+                        <div class="bengali-meaning">অত্যন্ত কঠোর (আইন)</div>
+                    </div>
+                    <div class="example">The new draconian laws have been criticized by human rights groups.</div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Adjectives & Adverbs for Tone (Part 2) -->
+        <div class="section" id="adjectives-part2">
+            <div class="section-header">বিশেষণ ও ক্রিয়া-বিশেষণ (পর্ব ২) - ২০ শব্দ</div>
+            <div class="term-grid">
+                <div class="term-card">
+                    <div class="term-name">Adamant</div>
+                    <div class="pronunciation">/অ্যা-ডা-মান্ট/</div>
+                    <div class="meaning">
+                        <div class="simple-meaning">Inflexible / Unyielding</div>
+                        <div class="bengali-meaning">একগুঁয়ে / непреклонен</div>
+                    </div>
+                    <div class="example">The minister was adamant that he would not resign.</div>
+                </div>
+                <div class="term-card">
+                    <div class="term-name">Ambiguous</div>
+                    <div class="pronunciation">/অ্যাম-বি-গু-য়াস/</div>
+                    <div class="meaning">
+                        <div class="simple-meaning">Unclear / Vague</div>
+                        <div class="bengali-meaning">দ্ব্যর্থক / অস্পষ্ট</div>
+                    </div>
+                    <div class="example">The wording of the agreement is highly ambiguous.</div>
+                </div>
+                <div class="term-card">
+                    <div class="term-name">Anomalous</div>
+                    <div class="pronunciation">/অ্যা-ন-মা-লাস/</div>
+                    <div class="meaning">
+                        <div class="simple-meaning">Irregular / Abnormal</div>
+                        <div class="bengali-meaning">ব্যতিক্রমী / অস্বাভাবিক</div>
+                    </div>
+                    <div class="example">The anomalous results of the experiment puzzled the scientists.</div>
+                </div>
+                <div class="term-card">
+                    <div class="term-name">Arcane</div>
+                    <div class="pronunciation">/আর-কেইন/</div>
+                    <div class="meaning">
+                        <div class="simple-meaning">Mysterious / Secret</div>
+                        <div class="bengali-meaning">রহস্যময় / গূঢ় (অল্প লোক জানে)</div>
+                    </div>
+                    <div class="example">He is an expert in the arcane rules of parliamentary procedure.</div>
+                </div>
+                <div class="term-card">
+                    <div class="term-name">Blatant</div>
+                    <div class="pronunciation">/ব্লেই-ট্যান্ট/</div>
+                    <div class="meaning">
+                        <div class="simple-meaning">Obvious / Flagrant</div>
+                        <div class="bengali-meaning">নির্লজ্জ / সুস্পষ্ট (খারাপ অর্থে)</div>
+                    </div>
+                    <div class="example">It was a blatant violation of international law.</div>
+                </div>
+                <div class="term-card">
+                    <div class="term-name">Imminent</div>
+                    <div class="pronunciation">/ই-মি-নেন্ট/</div>
+                    <div class="meaning">
+                        <div class="simple-meaning">About to happen</div>
+                        <div class="bengali-meaning">আসন্ন / অত্যাসন্ন</div>
+                    </div>
+                    <div class="example">A political crisis seems imminent.</div>
+                </div>
+                <div class="term-card">
+                    <div class="term-name">Intrinsic</div>
+                    <div class="pronunciation">/ইন-ট্রিন-সিক/</div>
+                    <div class="meaning">
+                        <div class="simple-meaning">Inherent / Essential</div>
+                        <div class="bengali-meaning">অন্তর্নিহিত / সহজাত</div>
+                    </div>
+                    <div class="example">The intrinsic value of education cannot be measured in money.</div>
+                </div>
+                <div class="term-card">
+                    <div class="term-name">Salient</div>
+                    <div class="pronunciation">/সেই-লি-য়েন্ট/</div>
+                    <div class="meaning">
+                        <div class="simple-meaning">Most important / Prominent</div>
+                        <div class="bengali-meaning">সবচেয়ে গুরুত্বপূর্ণ / প্রধান</div>
+                    </div>
+                    <div class="example">Let me summarize the salient points of the report.</div>
+                </div>
+                <div class="term-card">
+                    <div class="term-name">Stringent</div>
+                    <div class="pronunciation">/স্ট্রিন-জেন্ট/</div>
+                    <div class="meaning">
+                        <div class="simple-meaning">Strict / Severe</div>
+                        <div class="bengali-meaning">কঠোর / কড়া</div>
+                    </div>
+                    <div class="example">The company must comply with stringent environmental regulations.</div>
+                </div>
+                <div class="term-card">
+                    <div class="term-name">Tacit</div>
+                    <div class="pronunciation">/ট্যা-সিট/</div>
+                    <div class="meaning">
+                        <div class="simple-meaning">Unspoken / Implied</div>
+                        <div class="bengali-meaning">মৌন / উহ্য</div>
+                    </div>
+                    <div class="example">They had a tacit agreement not to talk about the past.</div>
+                </div>
+                <div class="term-card">
+                    <div class="term-name">Vehement</div>
+                    <div class="pronunciation">/ভি-হে-মেন্ট/</div>
+                    <div class="meaning">
+                        <div class="simple-meaning">Forceful / Passionate</div>
+                        <div class="bengali-meaning">জোরালো / আবেগপূর্ণ</div>
+                    </div>
+                    <div class="example">He issued a vehement denial of the accusations.</div>
+                </div>
+                <div class="term-card">
+                    <div class="term-name">Nominal</div>
+                    <div class="pronunciation">/ন-মি-নাল/</div>
+                    <div class="meaning">
+                        <div class="simple-meaning">Very small / Trivial</div>
+                        <div class="bengali-meaning">নামমাত্র / সামান্য</div>
+                    </div>
+                    <div class="example">The organization charges a nominal fee for its services.</div>
+                </div>
+                <div class="term-card">
+                    <div class="term-name">Exorbitant</div>
+                    <div class="pronunciation">/এক্স-অর-বি-ট্যান্ট/</div>
+                    <div class="meaning">
+                        <div class="simple-meaning">Extremely high (price)</div>
+                        <div class="bengali-meaning">অত্যধিক চড়া (দাম) / আকাশছোঁয়া</div>
+                    </div>
+                    <div class="example">The hotel charges exorbitant prices for its rooms.</div>
+                </div>
+                <div class="term-card">
+                    <div class="term-name">Flagrant</div>
+                    <div class="pronunciation">/ফ্লেই-গ্র্যান্ট/</div>
+                    <div class="meaning">
+                        <div class="simple-meaning">Shockingly obvious</div>
+                        <div class="bengali-meaning">সুস্পষ্ট ও গুরুতর (ভুল/অপরাধ)</div>
+                    </div>
+                    <div class="example">It was a flagrant abuse of power.</div>
+                </div>
+                <div class="term-card">
+                    <div class="term-name">Poignant</div>
+                    <div class="pronunciation">/পয়-নিয়্যান্ট/</div>
+                    <div class="meaning">
+                        <div class="simple-meaning">Touching / Moving</div>
+                        <div class="bengali-meaning">মর্মস্পর্শী / করুণ</div>
+                    </div>
+                    <div class="example">The film's poignant ending left the audience in tears.</div>
+                </div>
+                <div class="term-card">
+                    <div class="term-name">Prolific</div>
+                    <div class="pronunciation">/প্রো-লি-ফিক/</div>
+                    <div class="meaning">
+                        <div class="simple-meaning">Productive</div>
+                        <div class="bengali-meaning">উর্বর / প্রচুর সৃষ্টিকারী</div>
+                    </div>
+                    <div class="example">He was one of the most prolific writers of his generation.</div>
+                </div>
+                <div class="term-card">
+                    <div class="term-name">Sporadic</div>
+                    <div class="pronunciation">/স্পো-র‍্যা-ডিক/</div>
+                    <div class="meaning">
+                        <div class="simple-meaning">Occasional / Irregular</div>
+                        <div class="bengali-meaning">বিক্ষিপ্ত / অনিয়মিত</div>
+                    </div>
+                    <div class="example">Sporadic violence has continued since the ceasefire.</div>
+                </div>
+                <div class="term-card">
+                    <div class="term-name">Arbitrary</div>
+                    <div class="pronunciation">/আর-বি-ট্রা-রি/</div>
+                    <div class="meaning">
+                        <div class="simple-meaning">Random / Whimsical</div>
+                        <div class="bengali-meaning">খেয়ালখুশি মতো / এলোমেলো</div>
+                    </div>
+                    <div class="example">The decision to cancel the project seemed completely arbitrary.</div>
+                </div>
+                <div class="term-card">
+                    <div class="term-name">Egregious</div>
+                    <div class="pronunciation">/ই-গ্রে-জি-য়াস/</div>
+                    <div class="meaning">
+                        <div class="simple-meaning">Shockingly bad</div>
+                        <div class="bengali-meaning">অত্যন্ত গুরুতর / فاحش</div>
+                    </div>
+                    <div class="example">The company made an egregious error in its financial reporting.</div>
+                </div>
+                <div class="term-card">
+                    <div class="term-name">Palpable</div>
+                    <div class="pronunciation">/প্যাল-পা-বল/</div>
+                    <div class="meaning">
+                        <div class="simple-meaning">Tangible / Easily felt</div>
+                        <div class="bengali-meaning">সুস্পষ্ট / যা সহজেই অনুভব করা যায়</div>
+                    </div>
+                    <div class="example">There was a palpable sense of tension in the room.</div>
+                </div>
+            </div>
+        </div>
+
+        <div class="footer">
+            <p>পত্রিকার শব্দভান্ডার © ২০২৫ | সংবাদপত্র ও বিশ্লেষণধর্মী লেখার জন্য অপরিহার্য রেফারেন্স</p>
+        </div>
+    </div>
+
+    <script>
+        function searchTerms() {
+            let input = document.getElementById('searchInput').value.toLowerCase();
+            let termCards = document.getElementsByClassName('term-card');
+            let sections = document.getElementsByClassName('section');
+
+            for (let section of sections) {
+                let cards = section.getElementsByClassName('term-card');
+                let visibleCards = 0;
+
+                for (let card of cards) {
+                    let term = card.getElementsByClassName('term-name')[0].textContent.toLowerCase();
+                    let pronunciation = card.getElementsByClassName('pronunciation')[0].textContent.toLowerCase();
+                    let simpleMeaning = card.getElementsByClassName('simple-meaning')[0].textContent.toLowerCase();
+                    let bengaliMeaning = card.getElementsByClassName('bengali-meaning')[0].textContent.toLowerCase();
+                    let example = card.getElementsByClassName('example')[0].textContent.toLowerCase();
+
+                    if (term.includes(input) || pronunciation.includes(input) || simpleMeaning.includes(input) || bengaliMeaning.includes(input) || example.includes(input)) {
+                        card.style.display = '';
+                        visibleCards++;
+                    } else {
+                        card.style.display = 'none';
+                    }
+                }
+
+                section.style.display = visibleCards > 0 ? '' : 'none';
+            }
+        }
+    </script>
+</body>
+</html>
